@@ -1,0 +1,10 @@
+﻿[2026-12-14 12:12:38] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-14 12:12:43] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-14 12:12:44] INFO  Calculating the MD5 of isr4300-universalk9.17.09.10.SPA.bin (734 MB)
+[2026-12-14 12:12:53] INFO  Running verify /md5 bootflash:isr4300-universalk9.17.09.10.SPA.bin on the router (a few minutes).
+[2026-12-14 12:13:16] OK    bootflash:isr4300-universalk9.17.09.10.SPA.bin is already there and its MD5 matches (2d97f2aab8f37545f9a52abf33ff4694): no copy needed.
+[2026-12-14 12:13:17] WARN  Running config has unsaved changes: saving it.
+[2026-12-14 12:13:25] OK    Running config saved to startup config (write memory).
+[2026-12-14 12:13:26] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Cisco Terrfarom Upgrade\Backup\Qastal-WH-RTR_192-168-8-89_20261214-121238_pre-upgrade-running-config.cfg
+[2026-12-14 12:13:36] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Cisco Terrfarom Upgrade\Snapshot\Qastal-WH-RTR_192-168-8-89_20261214-121238_pre-snapshot.txt
+[2026-12-14 12:13:36] ERROR show platform resources reports Critical (C): bootflash | 2768MB(93%) | 3005MB | 70% | 90% | C
