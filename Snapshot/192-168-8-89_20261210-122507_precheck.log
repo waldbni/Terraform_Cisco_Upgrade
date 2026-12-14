@@ -1,0 +1,9 @@
+﻿[2026-12-10 12:25:07] INFO  PRECHECK 192.168.8.89: ISR4331 17.09.10 -> 17.12.08
+[2026-12-10 12:25:09] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 12:25:10] INFO  Calculating the MD5 of isr4300-universalk9.17.12.08.SPA.bin (742 MB)
+[2026-12-10 12:25:15] INFO  bootflash: 981 MB free, image + 10% needs 816 MB
+[2026-12-10 12:25:17] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 12:25:23] OK    Running config saved to startup config (write memory).
+[2026-12-10 12:25:24] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-122507_pre-upgrade-running-config.cfg
+[2026-12-10 12:25:34] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Snapshot\Qastal-WH-RTR_192-168-8-89_20261210-122507_pre-snapshot.txt
+[2026-12-10 12:25:34] ERROR The image must be copied, but "ip scp server enable" is not configured. Enable it, or copy the image to bootflash: by hand.

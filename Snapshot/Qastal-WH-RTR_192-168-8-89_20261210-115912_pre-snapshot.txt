@@ -1,0 +1,2206 @@
+﻿# Qastal-WH-RTR 192.168.8.89 - pre snapshot - 2026-12-10T11:59:28
+
+===== show version =====
+Cisco IOS XE Software, Version 17.09.10
+Cisco IOS Software [Cupertino], ISR Software (X86_64_LINUX_IOSD-UNIVERSALK9-M), Version 17.9.10, RELEASE SOFTWARE (fc2)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2026 by Cisco Systems, Inc.
+Compiled Fri 31-Jul-26 04:39 by mcpre
+
+
+Cisco IOS-XE software, Copyright (c) 2005-2026 by cisco Systems, Inc.
+All rights reserved.  Certain components of Cisco IOS-XE software are
+licensed under the GNU General Public License ("GPL") Version 2.0.  The
+software code licensed under GPL Version 2.0 is free software that comes
+with ABSOLUTELY NO WARRANTY.  You can redistribute and/or modify such
+GPL code under the terms of GPL Version 2.0.  For more details, see the
+documentation or "License Notice" file accompanying the IOS-XE software,
+or the applicable URL provided on the flyer accompanying the IOS-XE
+software.
+
+
+ROM: 16.12(2r)
+
+Qastal-WH-RTR uptime is 2 hours, 25 minutes
+Uptime for this control processor is 2 hours, 27 minutes
+System returned to ROM by Reload Command at 09:29:08 AMM Thu Dec 10 2026
+System restarted at 09:33:40 AMM Thu Dec 10 2026
+System image file is "bootflash:isr4300-universalk9.17.09.10.SPA.bin"
+Last reload reason: Reload Command
+
+
+
+This product contains cryptographic features and is subject to United
+States and local country laws governing import, export, transfer and
+use. Delivery of Cisco cryptographic products does not imply
+third-party authority to import, export, distribute or use encryption.
+Importers, exporters, distributors and users are responsible for
+compliance with U.S. and local country laws. By using this product you
+agree to comply with applicable laws and regulations. If you are unable
+to comply with U.S. and local laws, return this product immediately.
+
+A summary of U.S. laws governing Cisco cryptographic products may be found at:
+http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
+
+If you require further assistance please contact us by sending email to
+export@cisco.com.
+
+
+
+Suite License Information for Module:'esg' 
+
+--------------------------------------------------------------------------------
+Suite                 Suite Current         Type           Suite Next reboot     
+--------------------------------------------------------------------------------
+FoundationSuiteK9     None                  Smart License  None                  
+securityk9
+appxk9
+
+AdvUCSuiteK9          None                  Smart License  None                  
+uck9
+cme-srst
+cube
+
+
+Technology Package License Information: 
+
+-----------------------------------------------------------------
+Technology    Technology-package           Technology-package
+              Current       Type           Next reboot  
+------------------------------------------------------------------
+appxk9           None             Smart License    None
+uck9             uck9             Smart License    uck9
+securityk9       securityk9       Smart License    securityk9
+ipbase           ipbasek9         Smart License    ipbasek9
+
+The current throughput level is 100000 kbps 
+
+
+Smart Licensing Status: Smart Licensing Using Policy
+
+cisco ISR4331/K9 (1RU) processor with 1653355K/3071K bytes of memory.
+Processor board ID FDO2118A1TN
+Router operating mode: Autonomous
+3 Gigabit Ethernet interfaces
+4 Voice FXO interfaces
+32768K bytes of non-volatile configuration memory.
+4194304K bytes of physical memory.
+3125247K bytes of flash memory at bootflash:.
+
+Configuration register is 0x2102
+
+===== show inventory =====
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+INFO: Please use "show license UDI" to get serial number for licensing.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+NAME: "Chassis", DESCR: "Cisco ISR4331 Chassis"
+PID: ISR4331/K9        , VID: V04  , SN: FDO2118A1TN
+
+NAME: "Power Supply Module 0", DESCR: "250W AC Power Supply for Cisco ISR 4330"
+PID: PWR-4330-AC       , VID: V02  , SN: DCA211412YX
+
+NAME: "Fan Tray", DESCR: "Cisco ISR4330 Fan Assembly"
+PID: ACS-4330-FANASSY  , VID:      , SN:            
+
+NAME: "module 0", DESCR: "Cisco ISR4331 Built-In NIM controller"
+PID: ISR4331/K9        , VID:      , SN:            
+
+NAME: "NIM subslot 0/1", DESCR: "NIM-4FXO Voice Analog Module"
+PID: NIM-4FXO          , VID: V02  , SN: FOC211014R3
+
+NAME: "PVDM subslot 0/4", DESCR: "PVDM4-32 Voice DSP Module"
+PID: PVDM4-32          , VID: V02  , SN: FOC2113413B
+
+NAME: "NIM subslot 0/0", DESCR: "Front Panel 3 ports Gigabitethernet Module"
+PID: ISR4331-3x1GE     , VID: V01  , SN:            
+
+NAME: "subslot 0/0 transceiver 2", DESCR: "GE T"
+PID: GLC-TE              , VID: V01  , SN: AVC21172C6X     
+
+NAME: "module 1", DESCR: "Cisco ISR4331 Built-In SM controller"
+PID: ISR4331/K9        , VID:      , SN:            
+
+NAME: "module R0", DESCR: "Cisco ISR4331 Route Processor"
+PID: ISR4331/K9        , VID: V04  , SN: FDO211612LL
+
+NAME: "module F0", DESCR: "Cisco ISR4331 Forwarding Processor"
+PID: ISR4331/K9        , VID:      , SN:
+
+===== show platform =====
+Chassis type: ISR4331/K9
+
+Slot      Type                State                 Insert time (ago) 
+--------- ------------------- --------------------- ----------------- 
+0         ISR4331/K9          ok                    02:26:29      
+ 0/0      ISR4331-3x1GE       ok                    02:25:02      
+ 0/1      NIM-4FXO            ok                    02:24:30      
+ 0/4      PVDM4-32            ok                    02:23:22      
+1         ISR4331/K9          ok                    02:26:29      
+R0        ISR4331/K9          ok, active            02:26:29      
+F0        ISR4331/K9          ok, active            02:26:29      
+P0        PWR-4330-AC         ok                    02:25:37      
+P2        ACS-4330-FANASSY    ok                    02:25:37      
+
+Slot      CPLD Version        Firmware Version                        
+--------- ------------------- --------------------------------------- 
+0         15030325            16.12(2r)                           
+1         15030325            16.12(2r)                           
+R0        15030325            16.12(2r)                           
+F0        15030325            16.12(2r)
+
+===== show platform resources =====
+**State Acronym: H - Healthy, W - Warning, C - Critical                                             
+Resource                 Usage                 Max             Warning         Critical        State
+----------------------------------------------------------------------------------------------------
+RP0 (ok, active)                                                                               H    
+ Control Processor       21.94%                100%            80%             90%             H    
+  DRAM                   2256MB(57%)           3913MB          88%             93%             H    
+  bootflash              2766MB(93%)           3005MB          70%             90%             C    
+ESP0(ok, active)                                                                               H    
+ QFP                                                                                           H    
+  DRAM                   169314KB(64%)         262144KB        85%             95%             H    
+  IRAM                   207KB(10%)            2048KB          85%             95%             H    
+  CPU Utilization        1.00%                 100%            90%             95%             H    
+  B4Q Pool 124           6KB(0%)               1686KB          75%             85%             H    
+  B4Q Pool 128           2KB(0%)               1740KB          75%             85%             H    
+  B4Q Pool 256           4KB(0%)               3481KB          75%             85%             H    
+  B4Q Pool 512           9KB(0%)               4177KB          75%             85%             H    
+  B4Q Pool 1024          40KB(0%)              7736KB          75%             85%             H    
+  B4Q Pool 1536          87KB(0%)              11247KB         75%             85%             H    
+  B4Q Pool 2048          0KB(0%)               14744KB         75%             85%             H    
+  B4Q Pool 4096          0KB(0%)               28696KB         75%             85%             H    
+  B4Q Pool 10240         220KB(0%)             37820KB         75%             85%             H    
+  B4Q Pool 16384         0KB(0%)               51808KB         75%             85%             H    
+  B4Q ZNM                34KB(0%)              193750KB        75%             85%             H
+
+===== show environment =====
+Number of Critical alarms:  0
+Number of Major alarms:     0
+Number of Minor alarms:     0
+
+ Slot        Sensor          Current State   Reading        Threshold(Minor,Major,Critical,Shutdown)
+ ----------  --------------  --------------- ------------   ---------------------------------------
+ P2          RPM: fan0       Normal          8700  RPM    	na
+ P2          RPM: fan1       Normal          8640  RPM    	na
+ P2          RPM: fan2       Normal          8640  RPM    	na
+ P2          RPM: fan3       Normal          8700  RPM    	na
+ P2          P: pwr          Normal          6     Watts  	na
+ R0          Temp: Inlet     Normal          24    Celsius	(na ,na ,47 ,na )(Celsius)
+ R0          Temp: Internal  Normal          24    Celsius	(na ,na ,na ,na )(Celsius)
+ R0          Temp: Outlet    Normal          28    Celsius	(na ,na ,75 ,na )(Celsius)
+ R0          Temp: CPU       Normal          29    Celsius	(na ,na ,100,na )(Celsius)
+ R0          V: 12v          Normal          11976 mV     	na
+ R0          V: 5v           Normal          5072  mV     	na
+ R0          V: 3.3v         Normal          3297  mV     	na
+ R0          V: 3.0v         Normal          3010  mV     	na
+ R0          V: 2.5v         Normal          2497  mV     	na
+ R0          V: 1.35v CPU    Normal          1346  mV     	na
+ R0          V: 1.8v         Normal          1811  mV     	na
+ R0          V: 1.2v         Normal          1198  mV     	na
+ R0          V: VNN CPU      Normal          967   mV     	na
+ R0          V: 1.1v         Normal          1067  mV     	na
+ R0          V: 1.0v         Normal          997   mV     	na
+ R0          V: 1.8v CPU     Normal          1818  mV     	na
+ R0          V: DDR          Normal          1522  mV     	na
+ R0          V: 3.3v STBY    Normal          3342  mV     	na
+ R0          V: 1.5v         Normal          1503  mV     	na
+ R0          V: 1.0v CPU     Normal          987   mV     	na
+ R0          V: VCC CPU      Normal          871   mV     	na
+ R0          V: 0.75v        Normal          756   mV     	na
+ R0          I: 12v          Normal          3     A      	na
+ R0          P: pwr          Normal          34    Watts  	na
+ 0/1         P: pwr: Pwr     Normal          5     Watts  	na
+
+===== show facility-alarm status =====
+System Totals  Critical: 0  Major: 0  Minor: 0
+
+Source                     Time                   Severity      Description [Index]
+------                     ------                 --------      -------------------
+
+GigabitEthernet0           Dec 10 2026 09:34:19   INFO          Physical Port Administrative State Down [2]
+
+===== show processes cpu sorted | exclude 0.00 =====
+CPU utilization for five seconds: 20%/3%; one minute: 8%; five minutes: 4%
+ PID Runtime(ms)     Invoked      uSecs   5Sec   1Min   5Min TTY Process 
+ 398        2569        1215       2114 12.23%  3.69%  0.83% 866 SSH Process      
+ 714       84755     2168813         39  0.79%  0.87%  0.88%   0 IP SLAs XOS Even 
+ 373       35804        1773      20194  0.79%  0.44%  0.41%   0 Flow Exporter Ti 
+ 716         615        5170        118  0.47%  0.07%  0.01%   0 SASRcvWQWrk2     
+ 136        5576       21817        255  0.47%  0.14%  0.09%   0 IOSXE-RP Punt Se 
+  91        9136       18275        499  0.31%  0.12%  0.09%   0 IOSD ipc task    
+ 446         281        1007        279  0.23%  0.04%  0.01%   0 TPLUS            
+  15       14219       39059        364  0.23%  0.16%  0.16%   0 ARP Input        
+ 140       10992      535723         20  0.07%  0.10%  0.09%   0 L2 LISP Punt Pro 
+ 241        5705      269617         21  0.07%  0.06%  0.07%   0 IP ARP Retry Age 
+ 142       11168      535723         20  0.07%  0.10%  0.09%   0 SIS Punt Process 
+ 303        3438       87048         39  0.07%  0.03%  0.02%   0 UDLD
+
+===== show memory statistics =====
+Tracekey : 1#b1606df4160bd3238e98d5352771848a  
+
+                Head    Total(b)     Used(b)     Free(b)   Lowest(b)  Largest(b)
+Processor  7F32426B6048   1693035868   274116720   1418919148   644203292   1048575908
+reserve P  7F32426B60A0      102404          92      102312      102312      102312
+ lsmpi_io  7F324076D1A8     3145304     3144480         824         824         412
+Dynamic heap limit(MB) 1000 	 Use(MB) 0
+
+===== show bootvar =====
+BOOT variable = bootflash:isr4300-universalk9.17.09.10.SPA.bin,1;bootflash:isr4300-universalk9.17.12.08.SPA.bin,1;
+CONFIG_FILE variable does not exist
+BOOTLDR variable does not exist
+Configuration register is 0x2102
+
+Standby not ready to show bootvar
+
+===== dir bootflash: =====
+Directory of bootflash:/
+
+374625  drwx            40960  Dec 10 2026 11:34:58 +03:00  tracelogs
+276897  drwx             4096  Dec 10 2026 09:36:12 +03:00  .installer
+195458  drwx             4096  Dec 10 2026 09:34:27 +03:00  license_evlog
+14      -rw-               30  Dec 10 2026 09:34:10 +03:00  throughput_monitor_params
+19      -rw-           137940  Dec 10 2026 09:33:55 +03:00  memleak.tcl
+146593  drwx             4096  Dec 10 2026 09:33:52 +03:00  .prst_sync
+18      -rwx             5854  Dec 10 2026 09:33:20 +03:00  mode_event_log
+97729   drwx             4096  Dec 10 2026 09:33:16 +03:00  core
+211746  drwx             4096  Dec 10 2026 09:32:28 +03:00  sysboot
+48865   -rw-        769143754  Dec 10 2026 09:28:23 +03:00  isr4300-universalk9.17.09.10.SPA.bin
+12      -rw-        777616645   Dec 9 2026 19:59:48 +03:00  isr4300-universalk9.17.12.08.SPA.bin
+293186  drwx             4096  Nov 10 2026 16:33:14 +03:00  .dbpersist
+16      -rw-             1939   Nov 3 2026 06:04:38 +03:00  trustidrootx3_ca_062035.ca
+162881  drwx             4096   Nov 3 2026 06:03:12 +03:00  pcap
+130305  drwx             4096  Jan 12 2024 15:04:14 +03:00  SHARED-IOX
+114018  drwx             4096  Aug 14 2022 12:45:32 +03:00  .geo
+15      -rw-             1923  Aug 14 2022 12:45:09 +03:00  trustidrootx3_ca_092024.ca
+325762  drwx             4096   Mar 9 2022 12:17:37 +03:00  onep
+342049  drwx             4096   Mar 9 2022 12:17:09 +03:00  virtual-instance
+21      -rwx             1314   Mar 9 2022 12:17:06 +03:00  trustidrootx3_ca.ca
+20      -rw-            20109   Mar 9 2022 12:17:06 +03:00  ios_core.p7b
+13      -rw-                0   May 3 2017 17:07:08 +03:00  tracelogs.924
+309473  drwx             4096   May 3 2017 17:06:59 +03:00  .rollback_timer
+11      drwx            16384   May 3 2017 16:36:01 +03:00  lost+found
+
+3149967360 bytes total (250384384 bytes free)
+
+===== show license summary =====
+Account Information:
+  Smart Account: <none>
+  Virtual Account: <none>
+
+License Usage:
+  License                 Entitlement Tag               Count Status
+  -----------------------------------------------------------------------------
+  uck9                    (ISR_4331_UnifiedCommun...)       1 IN USE
+  securityk9              (ISR_4331_Security)               1 IN USE
+  SRST_EP                 (SRST_EP)                        10 IN USE
+
+===== show ip interface brief =====
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0/0   100.20.0.89     YES NVRAM  up                    up      
+GigabitEthernet0/0/1   unassigned      YES NVRAM  up                    up      
+GigabitEthernet0/0/1.1 172.16.89.1     YES NVRAM  up                    up      
+GigabitEthernet0/0/1.2 172.17.89.1     YES NVRAM  up                    up      
+GigabitEthernet0/0/1.3 172.18.89.1     YES NVRAM  up                    up      
+Gi0/0/1.100            10.140.89.1     YES NVRAM  up                    up      
+GigabitEthernet0/0/2   100.16.0.89     YES NVRAM  up                    up      
+Service-Engine0/1/0    unassigned      YES unset  up                    up      
+Service-Engine0/4/0    unassigned      YES unset  up                    up      
+GigabitEthernet0       unassigned      YES NVRAM  administratively down down    
+Loopback0              192.168.8.89    YES NVRAM  up                    up      
+Tunnel89               100.22.0.94     YES NVRAM  up                    up      
+Tunnel189              100.18.0.94     YES NVRAM  up                    up
+
+===== show ip route summary =====
+IP routing table name is default (0x0)
+IP routing table maximum-paths is 32
+Route Source    Networks    Subnets     Replicates  Overhead    Memory (bytes)
+connected       0           17          0           1904        5304
+static          0           0           0           0           0
+application     0           0           0           0           0
+eigrp 100       1           0           0           144         312
+internal        6                                               3872
+Total           7           17          0           2048        9488
+
+===== show ip ospf neighbor =====
+
+
+===== show bgp all summary =====
+% BGP not active
+
+===== show ip eigrp neighbors =====
+EIGRP-IPv4 Neighbors for AS(100)
+H   Address                 Interface              Hold Uptime   SRTT   RTO  Q  Seq
+                                                   (sec)         (ms)       Cnt Num
+1   100.18.0.93             Tu189                    12 02:24:09   11   100  0  19745631
+0   100.22.0.93             Tu89                     14 02:24:09    3   100  0  39252404
+
+===== show standby brief =====
+
+
+===== show crypto session =====
+Crypto session current status
+
+Interface: Tunnel89
+Profile: BRANCH-UNIFIED-PROFILE
+Session status: UP-ACTIVE     
+Peer: 100.20.0.1 port 500 
+  Session ID: 1  
+  IKEv2 SA: local 100.20.0.89/500 remote 100.20.0.1/500 Active 
+  IPSEC FLOW: permit 47   host 100.20.0.89 host 100.20.0.1 
+        Active SAs: 2, origin: crypto map
+
+Interface: Tunnel189
+Profile: BRANCH-UNIFIED-PROFILE
+Session status: UP-ACTIVE     
+Peer: 100.16.0.1 port 500 
+  Session ID: 2  
+  IKEv2 SA: local 100.16.0.89/500 remote 100.16.0.1/500 Active 
+  IPSEC FLOW: permit 47   host 100.16.0.89 host 100.16.0.1 
+        Active SAs: 2, origin: crypto map
+
+===== show cdp neighbors =====
+% CDP is not enabled
+
+===== show logging =====
+Syslog logging: enabled (0 messages dropped, 183 messages rate-limited, 0 flushes, 1 overruns, xml disabled, filtering disabled)
+
+No Active Message Discriminator.
+
+
+
+No Inactive Message Discriminator.
+
+
+    Console logging: level critical, 1 messages logged, xml disabled,
+                     filtering disabled
+    Monitor logging: level debugging, 0 messages logged, xml disabled,
+                     filtering disabled
+    Buffer logging:  level debugging, 757 messages logged, xml disabled,
+                    filtering disabled
+    Exception Logging: size (4096 bytes)
+    Count and timestamp logging messages: disabled
+    Persistent logging: disabled
+
+No active filter modules.
+
+    Trap logging: level informational, 767 message lines logged
+        Logging to 192.168.210.10  (udp port 5514, audit disabled,
+              link up),
+              766 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging to 192.168.200.150  (udp port 514, audit disabled,
+              link up),
+              767 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging to 192.168.200.140  (udp port 514, audit disabled,
+              link up),
+              767 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging to 10.30.38.30  (udp port 514, audit disabled,
+              link up),
+              767 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging to 10.30.38.16  (udp port 514, audit disabled,
+              link up),
+              767 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging to 10.30.38.20  (udp port 514, audit disabled,
+              link up),
+              767 message lines logged, 
+              0 message lines rate-limited, 
+              0 message lines dropped-by-MD, 
+              xml disabled, sequence number disabled
+              filtering disabled
+        Logging Source-Interface:       VRF Name:
+        Loopback0                       
+    TLS Profiles: 
+
+Log Buffer (160000 bytes):
+
+*Dec 10 06:33:43.429: %CRYPTO-5-SELF_TEST_START: Crypto algorithms release (Rel5a)
+       begin self-test
+*Dec 10 06:33:44.132: %CRYPTO-5-SELF_TEST_END: Crypto algoritms self-test completed successfully
+       All tests passed.
+*Dec 10 06:33:45.383: %ISR_THROUGHPUT-6-LEVEL: Throughput level has been set to 100000 kbps
+*Dec 10 06:33:48.745: %SMART_LIC-6-AGENT_ENABLED: Smart Agent for Licensing is enabled 
+*Dec 10 06:33:49.175: %SMART_LIC-6-EXPORT_CONTROLLED: Usage of export controlled features is not allowedESG-PM-ACL:[subsys-init] Init ESG-ACL subsystem starting
+
+*Dec 10 06:33:51.780: 
+*Dec 10 06:33:56.898: %SPANTREE-5-EXTENDED_SYSID: Extended SysId enabled for type vlan
+*Dec 10 06:33:56.966: %TLSCLIENT-5-TLSCLIENT_IOS: TLS Client is IOS based
+*Dec 10 06:33:57.378: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_ENFORCED: Cisco PSB security compliance is being enforced
+*Dec 10 06:33:57.378: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by this platform for use of RSA Key Size
+*Dec 10 06:33:57.683: %CUBE-3-LICENSING:  SIP trunking (CUBE) licensing is now based on dynamic sessions counting, static license capacity configuration through 'mode border-element license capacity' would be ignored.
+*Dec 10 06:33:57.683: %SIP-5-LICENSING: CUBE license reporting period has been set to the minimum value of 8 hours.
+*Dec 10 06:33:57.688: %VOICE_HA-7-STATUS: CUBE HA-supported platform detected.
+*Dec 10 06:33:57.834: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKEv2 for use of DES
+*Dec 10 06:33:57.834: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKEv2 for use of 3DES
+*Dec 10 06:33:57.834: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKEv2 for use of DH
+*Dec 10 06:33:57.834: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKEv2 for use of MD5
+*Dec 10 06:33:57.834: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKEv2 for use of SHA1
+*Dec 10 06:33:57.845: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKMP for use of DES
+*Dec 10 06:33:57.845: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKMP for use of 3DES
+*Dec 10 06:33:57.845: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKMP for use of DH
+*Dec 10 06:33:57.845: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKMP for use of MD5
+*Dec 10 06:33:57.845: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Crypto IKMP for use of SHA1
+*Dec 10 06:33:57.849: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSEC key engine for use of 3DES
+*Dec 10 06:33:57.849: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSEC key engine for use of MD5
+*Dec 10 06:33:57.849: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSEC key engine for use of DES
+*Dec 10 06:33:57.851: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSec background proc for use of 3DES
+*Dec 10 06:33:57.851: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSec background proc for use of MD5
+*Dec 10 06:33:57.851: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by IPSec background proc for use of DES
+*Dec 10 06:33:57.932: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Syslog Traps for use of MD5
+*Dec 10 06:33:57.932: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Syslog Traps for use of DES
+*Dec 10 06:33:57.932: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by Syslog Traps for use of 3DES
+*Dec 10 06:33:58.696: %LINK-3-UPDOWN: Interface Lsmpi0, changed state to up
+*Dec 10 06:33:59.018: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by encrypt proc for use of 3DES
+*Dec 10 06:33:59.018: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by encrypt proc for use of MD5
+*Dec 10 06:33:59.021: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by encrypt proc for use of DES
+*Dec 10 06:33:59.062: %VOICE_HA-7-STATUS: Create VOICE HA INFRA processes now....
+*Dec 10 06:33:59.137: %PNP-6-PNP_DISCOVERY_STARTED: PnP Discovery started
+*Dec 10 06:33:20.087: %BOOT-5-OPMODE_LOG: R0/0: binos: System booted in AUTONOMOUS mode
+*Dec 10 06:33:50.672: %FLASH_CHECK-3-DISK_QUOTA: R0/0: flash_check: Flash disk quota exceeded [free space is 239624 kB] - Please clean up files on bootflash.
+*Dec 10 06:33:52.036: %CMRP_PFU-6-FANASSY_INSERTED: R0/0: cmand: Fan Assembly is inserted.
+*Dec 10 06:33:59.505: %LINK-3-UPDOWN: Interface EOBC0, changed state to up
+*Dec 10 06:33:59.506: %LINEPROTO-5-UPDOWN: Line protocol on Interface LI-Null0, changed state to up
+*Dec 10 06:33:59.508: %LINEPROTO-5-UPDOWN: Line protocol on Interface VoIP-Null0, changed state to up
+*Dec 10 06:33:59.509: %LINK-3-UPDOWN: Interface GigabitEthernet0, changed state to down
+*Dec 10 06:33:59.513: %IOSXE_RP_ALARM-6-INFO: ASSERT CRITICAL GigabitEthernet0 Physical Port Link Down 
+*Dec 10 06:33:59.513: %LINK-3-UPDOWN: Interface LIIN0, changed state to up
+*Dec 10 06:33:59.773: %LINEPROTO-5-UPDOWN: Line protocol on Interface Lsmpi0, changed state to up
+*Dec 10 06:34:00.914: %SMART_LIC-6-USAGE_NO_ACK: A Usage report acknowledgement has not been received in the last 0 days.
+*Dec 10 06:34:00.915: %LINEPROTO-5-UPDOWN: Line protocol on Interface EOBC0, changed state to up
+*Dec 10 06:34:00.916: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0, changed state to down
+*Dec 10 06:34:00.917: %LINEPROTO-5-UPDOWN: Line protocol on Interface LIIN0, changed state to up
+*Dec 10 06:34:00.940: %SIP-5-LICENSING: smart license report is not acknowledged.
+*Dec 10 06:34:01.078: %SYS-5-CONFIG_P: Configured programmatically by process MGMT VRF Process from console as vty0
+*Dec 10 06:34:04.440: %IOSXE_MGMTVRF-6-CREATE_SUCCESS_INFO: Management vrf Mgmt-intf created with ID 1, ipv4 table-id 0x1, ipv6 table-id 0x1E000001
+*Dec 10 06:34:04.564: %SYS-5-CONFIG_P: Configured programmatically by process MGMT VRF Process from console as vty0
+*Dec 10 06:33:59.221: %CMLIB-6-THROUGHPUT_VALUE: R0/0: cmand: Throughput license found, throughput set to 100000 kbps
+*Dec 10 06:34:06.168: %ONEP_BASE-6-SS_ENABLED: ONEP: Service set Base was enabled by Default
+*Dec 10 06:34:08.822: %SYS-7-NVRAM_INIT_WAIT_TIME: Waited 0 seconds for NVRAM to be available
+*Dec 10 06:34:10.429: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named IOS-CA has been generated or imported by crypto config
+*Dec 10 06:34:10.484: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named IOS-CA# has been generated or imported by crypto config
+*Dec 10 06:34:10.511: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named Qastal-WH-RTR.bankaletihad.com has been generated or imported by crypto config
+*Dec 10 06:34:10.572: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by PDU DISPATCHER for use of MD5
+*Dec 10 06:34:10.572: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by PDU DISPATCHER for use of DES
+*Dec 10 06:34:10.572: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by PDU DISPATCHER for use of 3DES
+*Dec 10 06:34:10.572: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP ENGINE for use of MD5
+*Dec 10 06:34:10.572: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP ENGINE for use of DES
+*Dec 10 06:34:10.573: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP ENGINE for use of 3DES
+*Dec 10 06:34:10.635: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP Traps for use of MD5
+*Dec 10 06:34:10.635: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP Traps for use of DES
+*Dec 10 06:34:10.635: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SNMP Traps for use of 3DES
+*Dec 10 06:34:10.662: %SYS-6-PRIVCFG_DECRYPT_SUCCESS: Successfully apply the private config file
+*Dec 10 06:34:10.699: %SYS-4-CONFIG_NEWER: Configuration from version 17.12 may not be correctly understood
+*Dec 10 06:34:11.106 UTC: %SYS-5-LOG_CONFIG_CHANGE: Buffer logging: level debugging, xml disabled, filtering disabled, size (160000)
+*Dec 10 06:34:11.108 UTC: %SYS-5-LOG_CONFIG_CHANGE: Console logging: level critical, xml disabled, filtering disabled
+*Dec 10 06:34:11.338 UTC: %SYS-6-CLOCKUPDATE: System clock has been updated from 06:34:11 UTC Thu Dec 10 2026 to 09:34:11 AMM Thu Dec 10 2026, configured from console by vty0.
+*Dec 10 06:34:12.541 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Loopback0, changed state to up
+*Dec 10 06:34:12.857 UTC: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: IOS-CA created succesfully
+*Dec 10 06:34:12.864 UTC: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: IOS_CA created succesfully
+*Dec 10 06:34:12.869 UTC: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: SLA-TrustPoint created succesfully
+*Dec 10 06:34:13.162 UTC: ***********************************************************
+Detailed call stats collection has been turned on
+Use "media disable-detailed-stats" under "voice service voip"to turn it off
+***********************************************************
+
+*Dec 10 06:34:13.329 UTC: SBC MPS TDL Error: Failed to handle GET_CAPS response.
+*Dec 10 06:34:14.200 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:notify syslog contenttype plaintext 
+*Dec 10 06:34:14.203 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:memory free low-watermark processor 69085
+*Dec 10 06:34:14.270 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:spanning-tree extend system-id 
+*Dec 10 06:34:14.290 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:enable secret 9 *
+*Dec 10 06:34:14.355 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:username local1 privilege 15 secret 9 *
+*Dec 10 06:34:14.355 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:!config: USER TABLE MODIFIED
+*Dec 10 06:34:14.359 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:username yaser privilege 15 secret 9 *
+*Dec 10 06:34:14.359 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:!config: USER TABLE MODIFIED
+*Dec 10 06:34:14.379 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:redundancy 
+*Dec 10 06:34:14.380 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mode none 
+*Dec 10 06:34:14.414 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ikev2 proposal IKEV2-PROPOSAL 
+*Dec 10 06:34:14.455 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encryption aes-cbc-256 
+*Dec 10 06:34:14.456 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:integrity sha256 
+*Dec 10 06:34:14.479 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:group 14 
+*Dec 10 06:34:14.482 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ikev2 policy IKEV2-POLICY 
+*Dec 10 06:34:14.496 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:match fvrf any 
+*Dec 10 06:34:14.497 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:proposal IKEV2-PROPOSAL
+*Dec 10 06:34:14.500 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ikev2 keyring *
+*Dec 10 06:34:14.500 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:peer HQ-UMNIAH
+*Dec 10 06:34:14.521 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:address 100.16.0.1
+*Dec 10 06:34:14.541 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:pre-shared-key M[XI7o%9R_3Cwe|~C@m}Ha2i9Wf$ZOhk(]co`v
+*Dec 10 06:34:14.542 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:peer HQ-ORANGE
+*Dec 10 06:34:14.543 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:address 100.20.0.1
+*Dec 10 06:34:14.545 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:pre-shared-key M[XI7o%9R_3Cwe|~C@m}Ha2i9Wf$ZOhk(]co`v
+*Dec 10 06:34:14.566 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ikev2 profile BRANCH-UNIFIED-PROFILE
+*Dec 10 06:34:14.590 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:match identity remote address 100.16.0.1 255.255.255.255 
+*Dec 10 06:34:14.591 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:match identity remote address 100.20.0.1 255.255.255.255 
+*Dec 10 06:34:14.598 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authentication remote pre-share 
+*Dec 10 06:34:14.599 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authentication local pre-share 
+*Dec 10 06:34:14.600 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:keyring local *
+*Dec 10 06:34:14.641 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no cdp run 
+*Dec 10 06:34:14.787 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:class-map match-all DVR-QoS
+*Dec 10 06:34:14.852 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:match access-group name DVR-QoS
+*Dec 10 06:34:14.855 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:policy-map DVR-QoS
+*Dec 10 06:34:14.857 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:class DVR-QoS
+*Dec 10 06:34:14.909 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:police 512000  192000 384000 conform-action transmit exceed-action drop violate-action drop 
+*Dec 10 06:34:14.931 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto isakmp policy 10
+*Dec 10 06:34:14.932 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encryption aes 256 
+*Dec 10 06:34:14.932 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:hash sha 
+*Dec 10 06:34:14.933 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authentication pre-share 
+*Dec 10 06:34:14.934 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:group 14 
+*Dec 10 06:34:14.935 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto isakmp policy 200
+*Dec 10 06:34:14.936 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encryption aes 256 
+*Dec 10 06:34:14.936 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:hash sha256 
+*Dec 10 06:34:14.937 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:group 14 
+*Dec 10 06:34:14.941 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto isakmp key * address 0.0.0.0        
+*Dec 10 06:34:14.961 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto isakmp keepalive 10 3
+*Dec 10 06:34:15.003 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec transform-set WANEnc-Cert esp-aes esp-sha256-hmac 
+*Dec 10 06:34:15.016 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mode tunnel 
+*Dec 10 06:34:15.019 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec transform-set ZAIN-TRANS-SET esp-aes esp-sha256-hmac 
+*Dec 10 06:34:15.020 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mode tunnel 
+*Dec 10 06:34:15.023 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec transform-set BRANCH-TRANS-SET esp-aes esp-sha256-hmac 
+*Dec 10 06:34:15.024 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mode tunnel 
+*Dec 10 06:34:15.027 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec transform-set TS-AES256-SHA256 esp-aes 256 esp-sha256-hmac 
+*Dec 10 06:34:15.027 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mode transport 
+*Dec 10 06:34:15.049 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec profile BRANCH-WAN-CRYPTO-PROF
+*Dec 10 06:34:15.068 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set TS-AES256-SHA256 
+*Dec 10 06:34:15.107 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set ikev2-profile BRANCH-UNIFIED-PROFILE
+*Dec 10 06:34:15.110 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec profile BRANCH-WAN-IKEv2-CRYPTO-PROF
+*Dec 10 06:34:15.111 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set TS-AES256-SHA256 
+*Dec 10 06:34:15.112 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set ikev2-profile BRANCH-UNIFIED-PROFILE
+*Dec 10 06:34:15.115 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec profile WANEnc-CertProfile
+*Dec 10 06:34:15.116 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set WANEnc-Cert 
+*Dec 10 06:34:15.118 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto ipsec profile ZAIN-WAN-CRYPTO-PROF
+*Dec 10 06:34:15.119 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set ZAIN-TRANS-SET 
+*Dec 10 06:34:15.122 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto dynamic-map BRANCH-GRE-DYNAMIC-MAP 10
+*Dec 10 06:34:15.123 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set BRANCH-TRANS-SET 
+*Dec 10 06:34:15.127 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto dynamic-map ZAIN-GRE-DYNAMIC-MAP 10
+*Dec 10 06:34:15.127 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:set transform-set ZAIN-TRANS-SET 
+*Dec 10 06:34:15.192 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:crypto map ZAIN-GRE-CRYPTO-MAP 10 ipsec-isakmp dynamic ZAIN-GRE-DYNAMIC-MAP 
+*Dec 10 06:34:15.196 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface Loopback0 
+*Dec 10 06:34:15.532 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 192.168.8.89 255.255.255.255
+*Dec 10 06:34:16.207 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface Tunnel89 
+*Dec 10 06:34:16.245 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description --- Zain 2M link ---
+*Dec 10 06:34:16.247 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:bandwidth 10000
+*Dec 10 06:34:16.271 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 100.22.0.94 255.255.255.252
+*Dec 10 06:34:16.272 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:delay 10
+*Dec 10 06:34:16.350 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel source 100.20.0.89
+*Dec 10 06:34:16.408 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel destination 100.20.0.1
+*Dec 10 06:34:16.431 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel protection ipsec profile BRANCH-WAN-CRYPTO-PROF
+*Dec 10 06:34:16.438 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface Tunnel189 
+*Dec 10 06:34:16.439 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description ##Umniah_6M_Link##
+*Dec 10 06:34:16.440 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:bandwidth 10000
+*Dec 10 06:34:16.443 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 100.18.0.94 255.255.255.252
+*Dec 10 06:34:16.465 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip mtu 1300
+*Dec 10 06:34:16.508 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip tcp adjust-mss 1260
+*Dec 10 06:34:16.511 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel source 100.16.0.89
+*Dec 10 06:34:16.514 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel destination 100.16.0.1
+*Dec 10 06:34:16.516 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tunnel protection ipsec profile BRANCH-WAN-IKEv2-CRYPTO-PROF
+*Dec 10 06:34:16.519 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/0 
+*Dec 10 06:34:16.535 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description --- Zain 2M link ---
+*Dec 10 06:34:16.566 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor Netflow-Monitor-Out  output 
+*Dec 10 06:34:16.609 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 100.20.0.89 255.255.254.0
+*Dec 10 06:34:16.646 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:negotiation auto 
+*Dec 10 06:34:16.648 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Tunnel89, changed state to down
+*Dec 10 06:34:16.649 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/1 
+*Dec 10 06:34:16.654 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  input 
+*Dec 10 06:34:16.659 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor Netflow-Monitor-In  input 
+*Dec 10 06:34:16.663 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  output 
+*Dec 10 06:34:16.682 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no ip address 
+*Dec 10 06:34:16.683 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:media-type rj45 
+*Dec 10 06:34:16.684 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:negotiation auto 
+*Dec 10 06:34:16.724 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/1.1 
+*Dec 10 06:34:16.971 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encapsulation dot1Q 1 native 
+*Dec 10 06:34:16.995 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  input 
+*Dec 10 06:34:17.167 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor IPv4_NETFLOW  input 
+*Dec 10 06:34:17.171 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  output 
+*Dec 10 06:34:17.175 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 172.16.89.1 255.255.255.0
+*Dec 10 06:34:17.179 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/1.2 
+*Dec 10 06:34:17.181 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encapsulation dot1Q 10
+*Dec 10 06:34:17.184 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  input 
+*Dec 10 06:34:17.187 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor IPv4_NETFLOW  input 
+*Dec 10 06:34:17.190 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  output 
+*Dec 10 06:34:17.193 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 172.17.89.1 255.255.255.0
+*Dec 10 06:34:17.195 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no cdp enable 
+*Dec 10 06:34:17.198 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/1.3 
+*Dec 10 06:34:17.201 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encapsulation dot1Q 20
+*Dec 10 06:34:17.204 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  input 
+*Dec 10 06:34:17.207 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor IPv4_NETFLOW  input 
+*Dec 10 06:34:17.210 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor NetFlow  output 
+*Dec 10 06:34:17.212 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 172.18.89.1 255.255.255.0
+*Dec 10 06:34:17.302 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-group IPCAM in 
+*Dec 10 06:34:17.307 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no cdp enable 
+*Dec 10 06:34:17.311 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/1.100 
+*Dec 10 06:34:17.313 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:encapsulation dot1Q 100
+*Dec 10 06:34:17.315 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 10.140.89.1 255.255.255.192
+*Dec 10 06:34:17.317 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0/0/2 
+*Dec 10 06:34:17.320 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip flow monitor Netflow-Monitor-Out  output 
+*Dec 10 06:34:17.323 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip address 100.16.0.89 255.255.254.0
+*Dec 10 06:34:17.325 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:media-type sfp 
+*Dec 10 06:34:17.326 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:negotiation auto 
+*Dec 10 06:34:17.329 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface Service-Engine0/1/0 
+*Dec 10 06:34:17.330 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface Service-Engine0/4/0 
+*Dec 10 06:34:17.334 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:interface GigabitEthernet0 
+*Dec 10 06:34:17.335 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:vrf forwarding Mgmt-intf
+*Dec 10 06:34:18.069 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no ip address 
+*Dec 10 06:34:18.197 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Tunnel189, changed state to down
+*Dec 10 06:34:18.298 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:shutdown 
+*Dec 10 06:34:18.300 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:negotiation auto 
+*Dec 10 06:34:18.334 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:router eigrp 100
+*Dec 10 06:34:18.345 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:variance 2
+*Dec 10 06:34:18.364 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 100.18.0.94 0.0.0.0
+*Dec 10 06:34:18.366 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 100.22.0.94 0.0.0.0
+*Dec 10 06:34:18.367 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 100.200.0.14 0.0.0.0
+*Dec 10 06:34:18.368 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 172.16.89.0 0.0.0.255
+*Dec 10 06:34:18.368 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 172.17.89.0 0.0.0.255
+*Dec 10 06:34:18.369 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 172.18.89.0 0.0.0.255
+*Dec 10 06:34:18.369 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:network 192.168.8.89 0.0.0.0
+*Dec 10 06:34:18.372 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip forward-protocol nd 
+*Dec 10 06:34:18.375 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip tftp source-interface Loopback0 
+*Dec 10 06:34:18.377 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip tftp blocksize 1024
+*Dec 10 06:34:18.401 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no ip http server 
+*Dec 10 06:34:18.403 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip http authentication local 
+*Dec 10 06:34:18.430 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no ip http secure-server 
+*Dec 10 06:34:18.433 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip http client source-interface GigabitEthernet0/0/1.1 
+*Dec 10 06:34:18.436 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip tacacs source-interface Loopback0 
+*Dec 10 06:34:18.438 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip ssh bulk-mode 131072
+*Dec 10 06:34:18.441 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip ssh time-out 60
+*Dec 10 06:34:18.444 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip ssh source-interface Loopback0 
+*Dec 10 06:34:18.476 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-list standard SOLAR_WINDS_ACL
+*Dec 10 06:34:18.620 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:7 permit 10.30.38.16
+*Dec 10 06:34:18.516 UTC: %QFP_FNF-4-FNF_MEM_UPLIMIT_WARN: F0/0: cpp_cp_svr: Netflow and Flexible Netflow configuration is using (80120444) bytes of data plane DRAM which exceeds the recommended maximum of (67108864) bytes.
+*Dec 10 06:34:18.624 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:8 permit 10.30.38.20
+*Dec 10 06:34:18.625 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:9 permit 10.30.38.30
+*Dec 10 06:34:18.627 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:10 permit 192.168.200.140
+*Dec 10 06:34:18.628 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:20 permit 10.12.11.177
+*Dec 10 06:34:18.630 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:30 deny any log 
+*Dec 10 06:34:18.651 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-list extended DVR-QoS
+*Dec 10 06:34:18.679 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:10 permit ip 172.18.89.0 0.0.0.255 10.2.50.0 0.0.0.255
+*Dec 10 06:34:18.681 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:20 deny ip any any 
+*Dec 10 06:34:18.685 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-list extended HTTP-Mgmt-Deny
+*Dec 10 06:34:18.707 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:10 deny tcp any any eq www 
+*Dec 10 06:34:18.709 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:20 permit ip any any 
+*Dec 10 06:34:18.712 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-list extended SSH
+*Dec 10 06:34:18.713 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:10 permit ip host 192.168.200.170 any 
+*Dec 10 06:34:18.716 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:20 permit ip host 192.168.200.140 any 
+*Dec 10 06:34:18.717 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:30 permit ip host 192.168.200.150 any 
+*Dec 10 06:34:18.718 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:40 permit ip host 10.2.60.11 any 
+*Dec 10 06:34:18.719 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:50 permit ip host 10.30.34.16 any 
+*Dec 10 06:34:18.720 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:60 permit ip host 10.5.64.16 any 
+*Dec 10 06:34:18.722 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:70 permit ip host 10.30.34.18 any 
+*Dec 10 06:34:18.724 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:80 permit ip host 10.5.64.20 any 
+*Dec 10 06:34:18.725 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:90 permit ip host 192.168.200.143 any 
+*Dec 10 06:34:18.727 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:200 deny ip any any 
+*Dec 10 06:34:19.073 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip sla 1
+*Dec 10 06:34:19.119 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:icmp-echo 192.168.200.140 source-ip 192.168.8.89
+*Dec 10 06:34:19.119 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:threshold 2
+*Dec 10 06:34:19.120 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timeout 1000
+*Dec 10 06:34:19.120 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:frequency 5
+*Dec 10 06:34:19.124 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip sla schedule 1 life forever start-time now 
+*Dec 10 06:34:19.129 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging history size 250
+*Dec 10 06:34:19.131 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging source-interface Loopback0 
+*Dec 10 06:34:19.134 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.210.10 port 0 CLI Request Triggered
+*Dec 10 06:34:19.134 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 192.168.210.10 transport udp port 5514
+*Dec 10 06:34:19.136 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.200.150 port 0 CLI Request Triggered
+*Dec 10 06:34:19.136 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 192.168.200.150
+*Dec 10 06:34:19.139 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.200.140 port 0 CLI Request Triggered
+*Dec 10 06:34:19.139 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 192.168.200.140
+*Dec 10 06:34:19.142 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.30 port 0 CLI Request Triggered
+*Dec 10 06:34:19.143 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 10.30.38.30
+*Dec 10 06:34:19.145 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.16 port 0 CLI Request Triggered
+*Dec 10 06:34:19.145 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 10.30.38.16
+*Dec 10 06:34:19.147 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.20 port 0 CLI Request Triggered
+*Dec 10 06:34:19.148 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging host 10.30.38.20
+*Dec 10 06:34:19.151 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ip access-list standard 50
+*Dec 10 06:34:19.152 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:10 permit 128.127.100.1
+*Dec 10 06:34:19.154 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:20 permit 192.168.204.2
+*Dec 10 06:34:19.155 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:30 deny any log 
+*Dec 10 06:34:19.158 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server group testuser v3 priv 
+*Dec 10 06:34:19.161 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server group SOLAR_Group v3 priv write SOLAR_View access SOLAR_WINDS_ACL
+*Dec 10 06:34:19.164 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server view SOLAR_View iso included 
+*Dec 10 06:34:19.169 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no snmp-server trap authentication vrf 
+*Dec 10 06:34:19.210 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no snmp-server trap authentication acl-failure 
+*Dec 10 06:34:19.212 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server trap-source Loopback0 
+*Dec 10 06:34:19.215 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server source-interface informs Loopback0 
+*Dec 10 06:34:19.398 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps snmp authentication linkdown linkup coldstart warmstart 
+*Dec 10 06:34:19.413 UTC: %LINK-5-CHANGED: Interface GigabitEthernet0, changed state to administratively down
+*Dec 10 06:34:19.415 UTC: %IOSXE_RP_ALARM-6-INFO: CLEAR CRITICAL GigabitEthernet0 Physical Port Link Down 
+*Dec 10 06:34:19.419 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vrrp 
+*Dec 10 06:34:19.422 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps flowmon 
+*Dec 10 06:34:19.450 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps pfr 
+*Dec 10 06:34:19.453 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ds1 
+*Dec 10 06:34:19.456 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity-perf throughput-notif 
+*Dec 10 06:34:19.460 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps sdwan omp system policy security 
+*Dec 10 06:34:19.463 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ds3 
+*Dec 10 06:34:19.466 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps call-home message-send-fail server-fail 
+*Dec 10 06:34:19.469 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps tty 
+*Dec 10 06:34:19.472 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps eigrp 
+*Dec 10 06:34:19.476 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps casa 
+*Dec 10 06:34:19.479 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf state-change 
+*Dec 10 06:34:19.482 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf errors 
+*Dec 10 06:34:19.485 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf retransmit 
+*Dec 10 06:34:19.488 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf lsa 
+*Dec 10 06:34:19.492 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific state-change nssa-trans-change 
+*Dec 10 06:34:19.495 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific state-change shamlink interface 
+*Dec 10 06:34:19.498 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific state-change shamlink neighbor 
+*Dec 10 06:34:19.501 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific errors 
+*Dec 10 06:34:19.504 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific retransmit 
+*Dec 10 06:34:19.508 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospf cisco-specific lsa 
+*Dec 10 06:34:19.542 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps xgcp 
+*Dec 10 06:34:19.545 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps bfd 
+*Dec 10 06:34:19.548 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps cef resource-failure peer-state-change peer-fib-state-change inconsistency 
+*Dec 10 06:34:19.551 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps config-copy 
+*Dec 10 06:34:19.555 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps config 
+*Dec 10 06:34:19.558 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps config-ctid 
+*Dec 10 06:34:19.561 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps memory bufferpeak 
+*Dec 10 06:34:19.564 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps fru-ctrl 
+*Dec 10 06:34:19.567 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity 
+*Dec 10 06:34:19.571 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps event-manager 
+*Dec 10 06:34:19.573 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps frame-relay 
+*Dec 10 06:34:19.577 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps frame-relay subif 
+*Dec 10 06:34:19.580 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps hsrp 
+*Dec 10 06:34:19.582 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity-state 
+*Dec 10 06:34:19.587 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ethernet cfm cc mep-up mep-down cross-connect loop config 
+*Dec 10 06:34:19.590 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ethernet cfm crosscheck mep-missing mep-unknown service-up 
+*Dec 10 06:34:19.593 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ether-oam 
+*Dec 10 06:34:19.596 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ethernet evc status create delete 
+*Dec 10 06:34:19.599 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity-qfp mem-res-thresh throughput-notif 
+*Dec 10 06:34:19.603 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity-sensor 
+*Dec 10 06:34:19.606 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps flash insertion removal lowspace 
+*Dec 10 06:34:19.609 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps adslline 
+*Dec 10 06:34:19.612 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vdsl2line 
+*Dec 10 06:34:19.615 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps isdn call-information 
+*Dec 10 06:34:19.619 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps isdn layer2 
+*Dec 10 06:34:19.622 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps isdn chan-not-avail 
+*Dec 10 06:34:19.625 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps isdn ietf 
+*Dec 10 06:34:19.628 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps cnpd 
+*Dec 10 06:34:19.630 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps srp 
+*Dec 10 06:34:19.651 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps entity-diag boot-up-fail hm-test-recover hm-thresh-reached scheduled-test-fail 
+*Dec 10 06:34:19.655 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps aaa_server 
+*Dec 10 06:34:19.658 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps atm subif 
+*Dec 10 06:34:19.661 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps bgp cbgp2 
+*Dec 10 06:34:19.664 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps pim neighbor-change rp-mapping-change invalid-pim-message 
+*Dec 10 06:34:19.668 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipmulticast 
+*Dec 10 06:34:19.671 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps msdp 
+*Dec 10 06:34:19.673 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps mvpn 
+*Dec 10 06:34:19.676 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps rsvp 
+*Dec 10 06:34:19.679 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps isis 
+*Dec 10 06:34:19.683 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dhcp 
+*Dec 10 06:34:19.686 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ip local pool 
+*Dec 10 06:34:19.689 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps nhrp nhs 
+*Dec 10 06:34:19.692 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps nhrp nhc 
+*Dec 10 06:34:19.695 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps nhrp nhp 
+*Dec 10 06:34:19.699 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps nhrp quota-exceeded 
+*Dec 10 06:34:19.701 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospfv3 state-change 
+*Dec 10 06:34:19.705 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ospfv3 errors 
+*Dec 10 06:34:19.719 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps pppoe 
+*Dec 10 06:34:19.722 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps cpu threshold 
+*Dec 10 06:34:19.726 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsla 
+*Dec 10 06:34:19.729 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps syslog 
+*Dec 10 06:34:19.731 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps smart-license 
+*Dec 10 06:34:19.752 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps pimstdmib neighbor-loss invalid-register invalid-join-prune rp-mapping-change interface-election 
+*Dec 10 06:34:19.756 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps l2tun session 
+*Dec 10 06:34:19.760 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps l2tun pseudowire status 
+*Dec 10 06:34:19.762 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps auth-framework sec-violation 
+*Dec 10 06:34:19.765 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps c3g 
+*Dec 10 06:34:19.768 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps lte 
+*Dec 10 06:34:19.772 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dial 
+*Dec 10 06:34:19.775 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dsp card-status 
+*Dec 10 06:34:19.778 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dsp oper-state 
+*Dec 10 06:34:19.781 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dsp video-usage 
+*Dec 10 06:34:19.784 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps dsp video-out-of-resource 
+*Dec 10 06:34:19.787 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps firewall serverstatus 
+*Dec 10 06:34:19.791 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps pki 
+*Dec 10 06:34:19.794 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps stpx inconsistency root-inconsistency loop-inconsistency 
+*Dec 10 06:34:19.815 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps port-security 
+*Dec 10 06:34:19.819 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps bridge newroot topologychange 
+*Dec 10 06:34:19.821 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vtp 
+*Dec 10 06:34:19.825 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vlancreate 
+*Dec 10 06:34:19.828 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vlandelete 
+*Dec 10 06:34:19.831 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ike policy add 
+*Dec 10 06:34:19.834 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ike policy delete 
+*Dec 10 06:34:19.837 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ike tunnel start 
+*Dec 10 06:34:19.841 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ike tunnel stop 
+*Dec 10 06:34:19.866 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec cryptomap add 
+*Dec 10 06:34:19.869 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec cryptomap delete 
+*Dec 10 06:34:19.872 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec cryptomap attach 
+*Dec 10 06:34:19.875 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec cryptomap detach 
+*Dec 10 06:34:19.879 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec tunnel start 
+*Dec 10 06:34:19.882 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec tunnel stop 
+*Dec 10 06:34:19.885 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ipsec too-many-sas 
+*Dec 10 06:34:19.888 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-start-registration 
+*Dec 10 06:34:19.891 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-registration-complete 
+*Dec 10 06:34:19.895 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-re-register 
+*Dec 10 06:34:19.898 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-rekey-rcvd 
+*Dec 10 06:34:19.901 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-rekey-fail 
+*Dec 10 06:34:19.903 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-rekey-pushed 
+*Dec 10 06:34:19.906 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi gm-incomplete-cfg 
+*Dec 10 06:34:19.910 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-no-rsa-keys 
+*Dec 10 06:34:19.913 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-new-registration 
+*Dec 10 06:34:19.917 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-reg-complete 
+*Dec 10 06:34:19.920 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-role-change 
+*Dec 10 06:34:19.923 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-gm-deleted 
+*Dec 10 06:34:19.927 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-peer-reachable 
+*Dec 10 06:34:19.930 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps gdoi ks-peer-unreachable 
+*Dec 10 06:34:19.977 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps alarms informational 
+*Dec 10 06:34:19.980 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps bulkstat collection transfer 
+*Dec 10 06:34:19.983 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ethernet cfm alarm 
+*Dec 10 06:34:19.987 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps rf 
+*Dec 10 06:34:19.990 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps transceiver all 
+*Dec 10 06:34:19.993 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps vrfmib vrf-up vrf-down vnet-trunk-up vnet-trunk-down 
+*Dec 10 06:34:19.996 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps ccme 
+*Dec 10 06:34:19.999 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps srst 
+*Dec 10 06:34:20.002 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server enable traps voice 
+*Dec 10 06:34:20.189 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 10.12.11.177 version 3 priv * 
+*Dec 10 06:34:20.345 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 10.30.38.16 version 3 priv * 
+*Dec 10 06:34:20.502 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 10.30.38.20 version 3 priv * 
+*Dec 10 06:34:20.657 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 10.30.38.30 version 3 priv * 
+*Dec 10 06:34:20.814 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 192.168.200.140 version 3 priv * 
+*Dec 10 06:34:20.969 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server host 128.127.50.15 version 3 priv * 
+*Dec 10 06:34:20.971 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:snmp-server context yaser
+*Dec 10 06:34:20.974 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tacacs-server key 7 *
+*Dec 10 06:34:20.976 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tacacs server ise-1
+*Dec 10 06:34:20.978 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:address ipv4 192.168.204.5
+*Dec 10 06:34:20.978 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:key 7 *
+*Dec 10 06:34:20.979 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:tacacs server ise-2
+*Dec 10 06:34:20.979 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:address ipv4 192.168.204.6
+*Dec 10 06:34:20.980 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:key 7 *
+*Dec 10 06:34:20.983 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:control-plane 
+*Dec 10 06:34:21.016 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-port 0/1/0 
+*Dec 10 06:34:21.060 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:trunk-group FXO
+*Dec 10 06:34:21.096 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory disconnect dualtone mid-call 
+*Dec 10 06:34:21.097 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory custom-cptone ABD
+*Dec 10 06:34:21.099 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory dualtone-detect-params 1
+*Dec 10 06:34:21.134 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:cptone JO 
+*Dec 10 06:34:21.147 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timeouts call-disconnect 1
+*Dec 10 06:34:21.148 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timeouts wait-release 1
+*Dec 10 06:34:21.149 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timing hookflash-out 500
+*Dec 10 06:34:21.151 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:connection plar opx 81324
+*Dec 10 06:34:21.152 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description ##PHONE NUMBER##
+*Dec 10 06:34:21.153 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:caller-id enable 
+*Dec 10 06:34:21.154 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-port 0/1/1 
+*Dec 10 06:34:21.154 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:trunk-group FXO
+*Dec 10 06:34:21.156 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory disconnect dualtone mid-call 
+*Dec 10 06:34:21.157 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory custom-cptone pcm
+*Dec 10 06:34:21.158 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:supervisory dualtone-detect-params 1
+*Dec 10 06:34:21.158 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:cptone JO 
+*Dec 10 06:34:21.159 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timeouts call-disconnect 1
+*Dec 10 06:34:21.161 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timeouts wait-release 1
+*Dec 10 06:34:21.161 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timing hookflash-out 500
+*Dec 10 06:34:21.162 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description ##PHONE NUMBER##
+*Dec 10 06:34:21.163 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:caller-id enable 
+*Dec 10 06:34:21.163 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-port 0/1/2 
+*Dec 10 06:34:21.165 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-port 0/1/3 
+*Dec 10 06:34:21.245 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mgcp behavior rsip-range tgcp-only
+*Dec 10 06:34:21.249 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mgcp behavior comedia-role none
+*Dec 10 06:34:21.251 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mgcp behavior comedia-check-media-src disable
+*Dec 10 06:34:21.254 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mgcp behavior comedia-sdp-force disable
+*Dec 10 06:34:21.257 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:mgcp profile default 
+*Dec 10 06:34:21.509 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 10  voip 
+*Dec 10 06:34:21.521 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description Dial-peer_To_CUCM-2
+*Dec 10 06:34:21.523 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern 81324
+*Dec 10 06:34:21.552 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session protocol sipv2 
+*Dec 10 06:34:21.567 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session target ipv4:10.10.100.11
+*Dec 10 06:34:21.569 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-class codec 1  
+*Dec 10 06:34:21.570 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dtmf-relay sip-info sip-kpml sip-notify 
+*Dec 10 06:34:21.572 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 11  voip 
+*Dec 10 06:34:21.574 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:description Dial-peer_To_CUCM-1
+*Dec 10 06:34:21.577 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:preference 1
+*Dec 10 06:34:21.577 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern 81324
+*Dec 10 06:34:21.578 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session protocol sipv2 
+*Dec 10 06:34:21.580 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session target ipv4:10.10.100.10
+*Dec 10 06:34:21.581 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-class codec 1  
+*Dec 10 06:34:21.583 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dtmf-relay sip-info sip-kpml sip-notify 
+*Dec 10 06:34:21.589 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 915  pots 
+*Dec 10 06:34:21.589 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:trunkgroup FXO
+*Dec 10 06:34:21.590 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern 9[4-6]......
+*Dec 10 06:34:21.593 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 916  pots 
+*Dec 10 06:34:21.595 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:trunkgroup FXO
+*Dec 10 06:34:21.596 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern 90[1-9].......
+*Dec 10 06:34:21.596 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:forward-digits 9
+*Dec 10 06:34:21.598 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 917  pots 
+*Dec 10 06:34:21.599 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:trunkgroup FXO
+*Dec 10 06:34:21.601 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern 907[7-9].......
+*Dec 10 06:34:21.602 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:forward-digits 10
+*Dec 10 06:34:21.603 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 15  voip 
+*Dec 10 06:34:21.605 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern ^[^9]...$
+*Dec 10 06:34:21.606 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session protocol sipv2 
+*Dec 10 06:34:21.609 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session target ipv4:10.10.100.11
+*Dec 10 06:34:21.609 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-class codec 1  
+*Dec 10 06:34:21.611 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dtmf-relay sip-notify sip-kpml 
+*Dec 10 06:34:21.612 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dial-peer voice 16  voip 
+*Dec 10 06:34:21.613 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:preference 1
+*Dec 10 06:34:21.615 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination-pattern ^[^9]...$
+*Dec 10 06:34:21.616 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session protocol sipv2 
+*Dec 10 06:34:21.618 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:session target ipv4:10.10.100.10
+*Dec 10 06:34:21.619 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:voice-class codec 1  
+*Dec 10 06:34:21.620 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:dtmf-relay sip-notify sip-kpml 
+*Dec 10 06:34:21.642 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:sip-ua 
+*Dec 10 06:34:21.672 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:retry invite 2
+*Dec 10 06:34:21.674 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:timers trying 150
+*Dec 10 06:34:21.704 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:banner motd ^CCC
+
+*******************************************************************************
+*                                                                             *
+*  This is a private computer system. It is for authorized use only. Users    *
+*  (authorized or unauthorized) have no explicit or implicit expectation of   *
+*  privacy.                                                                   *
+*                                                                             *
+*  Any or all uses of this system and all files on this system may be     **MSG 00001 TRUNCATED**
+**MSG 00001 CONTINUATION #01**    *
+*  intercepted, monitored, recorded, copied, audited, inspected, and          *
+*  disclosed to authorized site, law enforcement personnel, as well as        *
+*  authorized officials of other agencies.  By using this system, the user    *
+*  consents to such interception, monitoring, recording, copying, auditing,   *
+*  inspection, and disclosure at the discretion of authorized site personnel. *
+*                                                                             *
+*  Unauthorized or improper use of this system may result in administrative   *
+*  disciplinary action and civil and criminal penaltie**MSG 00001 TRUNCATED**
+**MSG 00001 CONTINUATION #02**s. By continuing to     *
+*  use this system you indicate your awareness of and consent to these terms  *
+*  and conditions of use. LOG OFF IMMEDIATELY if you do not agree to the      *
+*  conditions stated in this warning.                                         *
+*                                                                             *
+*******************************************************************************
+
+^C
+*Dec 10 06:34:21.708 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:line con 0
+*Dec 10 06:34:21.720 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:exec-timeout 3 0
+*Dec 10 06:34:21.721 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization exec CON
+*Dec 10 06:34:21.722 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging synchronous 
+*Dec 10 06:34:21.722 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:login authentication CON
+*Dec 10 06:34:21.723 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:stopbits 1 
+*Dec 10 06:34:21.727 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:line aux 0
+*Dec 10 06:34:21.727 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:privilege level 0
+*Dec 10 06:34:21.728 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no exec 
+*Dec 10 06:34:21.730 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:line vty 0
+*Dec 10 06:34:21.736 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:access-class SSH in 
+*Dec 10 06:34:21.738 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:exec-timeout 3 0
+*Dec 10 06:34:21.739 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:privilege level 0
+*Dec 10 06:34:21.739 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:no activation-character 
+*Dec 10 06:34:21.740 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization commands 1 VTY
+*Dec 10 06:34:21.741 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization commands 15 VTY
+*Dec 10 06:34:21.742 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization exec VTY
+*Dec 10 06:34:21.743 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging synchronous 
+*Dec 10 06:34:21.743 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:login authentication VTY
+*Dec 10 06:34:21.744 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport preferred telnet 
+*Dec 10 06:34:21.745 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport input ssh 
+*Dec 10 06:34:21.746 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport output ssh 
+*Dec 10 06:34:21.749 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:line vty 1 4
+*Dec 10 06:34:21.749 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:access-class SSH in 
+*Dec 10 06:34:21.750 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:exec-timeout 3 0
+*Dec 10 06:34:21.750 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:privilege level 0
+*Dec 10 06:34:21.752 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization commands 1 VTY
+*Dec 10 06:34:21.753 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization commands 15 VTY
+*Dec 10 06:34:21.753 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:authorization exec VTY
+*Dec 10 06:34:21.754 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:logging synchronous 
+*Dec 10 06:34:21.755 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:login authentication VTY
+*Dec 10 06:34:21.757 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport preferred telnet 
+*Dec 10 06:34:21.757 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport input ssh 
+*Dec 10 06:34:21.758 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport output ssh 
+*Dec 10 06:34:21.758 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:line vty 5 15
+*Dec 10 06:34:21.759 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:access-class SSH in 
+*Dec 10 06:34:21.761 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:exec-timeout 3 0
+*Dec 10 06:34:21.761 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:privilege level 0
+*Dec 10 06:34:21.762 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport preferred telnet 
+*Dec 10 06:34:21.762 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport input ssh 
+*Dec 10 06:34:21.763 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:transport output ssh 
+*Dec 10 06:34:21.824 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp authentication-key 10 md5 * 7
+*Dec 10 06:34:21.826 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp authenticate 
+*Dec 10 06:34:21.829 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp trusted-key 10
+*Dec 10 06:34:21.831 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp source Loopback0 
+*Dec 10 06:34:21.834 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp access-group peer 50
+*Dec 10 06:34:21.837 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp server 10.14.11.8
+*Dec 10 06:34:21.840 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp server 192.168.204.2 key 10
+*Dec 10 06:34:21.840 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:ntp server 10.14.11.7
+*Dec 10 06:34:21.859 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:call-home 
+*Dec 10 06:34:21.879 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:contact-email-addr sch-smart-licensing@cisco.com
+*Dec 10 06:34:21.882 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:profile "CiscoTAC-1"
+*Dec 10 06:34:21.882 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:active 
+*Dec 10 06:34:21.988 UTC: %PARSER-5-CFGLOG_LOGGEDCMD: User:vty0  logged command:destination transport-method http 
+*Dec 10 06:34:22.011 UTC: %SYS-5-CONFIG_I: Configured from memory by console
+*Dec 10 06:34:22.248 UTC: %IOSXE_OIR-6-REMSPA: SPA removed from subslot 0/0, interfaces disabled
+*Dec 10 06:34:22.265 UTC: %IOSXE_OIR-6-REMSPA: SPA removed from subslot 0/1, interfaces disabled
+*Dec 10 06:34:22.265 UTC: %IOSXE_OIR-6-REMSPA: SPA removed from subslot 0/4, interfaces disabled
+*Dec 10 06:34:22.366 UTC: %CRYPTO-5-SELF_TEST_START: Crypto algorithms release (Rel5a)
+       begin self-test
+*Dec 10 06:34:22.531 UTC: %DSPRM-5-UP_DOWN: DSP 1 in subslot 0/4, changed state to down
+*Dec 10 06:34:22.911 UTC: %IOSXE_OIR-6-SOFT_RELOADSPA: SPA(PVDM4-32) reloaded on subslot 0/4
+*Dec 10 06:34:23.216 UTC: %SPA_OIR-6-OFFLINECARD: SPA (PVDM4-32) offline in subslot 0/4
+*Dec 10 06:34:23.344 UTC: %SPA_OIR-6-OFFLINECARD: SPA (ISR4331-3x1GE) offline in subslot 0/0
+*Dec 10 06:34:23.383 UTC: %SPA_OIR-6-OFFLINECARD: SPA (NIM-4FXO) offline in subslot 0/1
+*Dec 10 06:34:23.700 UTC: %IOSXE_OIR-6-INSCARD: Card (fp) inserted in slot F0
+*Dec 10 06:34:23.726 UTC: %IOSXE_OIR-6-ONLINECARD: Card (fp) online in slot F0
+*Dec 10 06:34:23.845 UTC: %IOSXE_OIR-6-INSCARD: Card (cc) inserted in slot 0
+*Dec 10 06:34:23.845 UTC: %IOSXE_OIR-6-ONLINECARD: Card (cc) online in slot 0
+*Dec 10 06:34:23.895 UTC: %IOSXE_OIR-6-INSCARD: Card (cc) inserted in slot 1
+*Dec 10 06:34:23.895 UTC: %IOSXE_OIR-6-ONLINECARD: Card (cc) online in slot 1
+*Dec 10 06:34:23.481 UTC: %QFP_FNF-4-FNF_MEM_UPLIMIT_CLEAR: F0/0: cpp_cp_svr: Netflow and Flexible Netflow configuration is using (53727528) bytes of data plane DRAM which is now below the recommended maximum of (67108864) bytes.
+*Dec 10 06:34:24.014 UTC: %CRYPTO-5-SELF_TEST_END: Crypto algoritms self-test completed successfully
+       All tests passed.
+*Dec 10 06:34:24.247 UTC: %IOSXE_OIR-6-INSSPA: SPA inserted in subslot 0/0
+*Dec 10 06:34:24.248 UTC: %IOSXE_OIR-6-INSSPA: SPA inserted in subslot 0/1
+*Dec 10 06:34:24.248 UTC: %IOSXE_OIR-6-INSSPA: SPA inserted in subslot 0/4
+*Dec 10 06:34:26.007 UTC: %SSH-5-ENABLED: SSH 1.99 has been enabled
+*Dec 10 06:34:26.216 UTC: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is OFF
+*Dec 10 06:34:26.216 UTC: %CRYPTO-6-GDOI_ON_OFF: GDOI is OFF
+*Dec 10 06:34:26.373 UTC: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON
+*Dec 10 06:34:26.495 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.210.10 port 5514 started - CLI initiated
+*Dec 10 06:34:26.495 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.200.150 port 514 started - CLI initiated
+*Dec 10 06:34:26.496 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 192.168.200.140 port 514 started - CLI initiated
+*Dec 10 06:34:26.496 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.30 port 514 started - CLI initiated
+*Dec 10 06:34:26.496 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.16 port 514 started - CLI initiated
+*Dec 10 06:34:26.496 UTC: %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.30.38.20 port 514 started - CLI initiated
+*Dec 10 06:34:27.218 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface VoipNull0, changed state to up
+*Dec 10 06:34:27.348 UTC: %SYS-5-RESTART: System restarted --
+Cisco IOS Software [Cupertino], ISR Software (X86_64_LINUX_IOSD-UNIVERSALK9-M), Version 17.9.10, RELEASE SOFTWARE (fc2)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2026 by Cisco Systems, Inc.
+Compiled Fri 31-Jul-26 04:39 by mcpre
+*Dec 10 06:34:28.352 UTC: spa in 0/0, still in booting
+
+*Dec 10 06:34:28.468 UTC: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named IOS-CA.server has been generated or imported by crypto-engine
+*Dec 10 06:34:30.219 UTC: %SNMP-5-COLDSTART: SNMP agent on host Qastal-WH-RTR is undergoing a cold start
+*Dec 10 06:34:30.220 UTC: %SYS-5-CONFIG_I: Configured from console by console
+*Dec 10 06:34:30.482 UTC: %PLATFORM-4-LOWSPACE:  bootflash : low space alarm assert
+*Dec 10 06:34:32.380 UTC: %PNP-6-PNP_BEST_UDI_UPDATE: Best UDI [PID:ISR4331/K9,VID:V04,SN:FDO2118A1TN] identified via (entity-mibs)
+*Dec 10 06:34:32.381 UTC: %PNP-6-PNP_CDP_UPDATE: Device UDI [PID:ISR4331/K9,VID:V04,SN:FDO2118A1TN] identified for CDP
+*Dec 10 06:34:32.444 UTC: %PNP-6-PNP_DISCOVERY_STOPPED: PnP Discovery stopped (Startup Config Present)
+*Dec 10 06:34:32.457 UTC: %SYS-5-CONFIG_P: Configured programmatically by process EPM CREATE DEFAULT CWA URL ACL from console as console
+*Dec 10 06:34:32.451 UTC: %TRANSCEIVER-6-INSERTED: C0/0: iomd: transceiver module inserted in Gigabitethernet0/0/2
+*Dec 10 06:34:34.421 UTC: %SPA_OIR-6-ONLINECARD: SPA (ISR4331-3x1GE) online in subslot 0/0
+*Dec 10 06:34:34.539 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/0, changed state to down
+*Dec 10 06:34:35.562 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/1, changed state to down
+*Dec 10 06:34:35.794 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/2, changed state to down
+*Dec 10 06:34:38.004 UTC: %SYS-6-BOOTTIME: Time taken to reboot after reload =  330 seconds
+*Dec 10 06:34:43.287 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/0, changed state to up
+*Dec 10 06:34:44.288 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0/0, changed state to up
+*Dec 10 06:34:45.516 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/1, changed state to up
+*Dec 10 06:34:45.930 UTC: %CRYPTO-6-GDOI_ON_OFF: GDOI is OFF
+*Dec 10 06:34:46.516 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0/1, changed state to up
+*Dec 10 06:34:46.956 UTC: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: CISCO_IDEVID_SUDI created succesfully
+*Dec 10 06:34:46.976 UTC: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named CISCO_IDEVID_SUDI has been generated or imported by pki-sudi
+*Dec 10 06:34:47.011 UTC: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: CISCO_IDEVID_SUDI0 created succesfully
+*Dec 10 06:34:47.021 UTC: %PKI-2-NON_AUTHORITATIVE_CLOCK: PKI functions can not be initialized until an authoritative time source, like NTP, can be obtained.
+*Dec 10 06:34:48.211 UTC: %LINK-3-UPDOWN: Interface GigabitEthernet0/0/2, changed state to up
+*Dec 10 06:34:48.568 UTC: %CRYPTO-4-RECVD_PKT_INV_SPI: decaps: rec'd IPSEC packet has invalid spi for destaddr=100.20.0.89, prot=50, spi=0x4E814AF2(1317096178), srcaddr=100.20.0.1, input interface=Tunnel89
+*Dec 10 06:34:49.212 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0/2, changed state to up
+*Dec 10 06:34:54.440 UTC: modified extended attributes received from iomd(slot 0 bay 1 board 0)
+*Dec 10 06:34:54.441 UTC: %IOSXE_OIR-6-SOFT_RELOADSPA: SPA(NIM-4FXO) reloaded on subslot 0/1
+*Dec 10 06:34:54.446 UTC: %SPA_OIR-6-OFFLINECARD: SPA (NIM-4FXO) offline in subslot 0/1
+*Dec 10 06:34:58.353 UTC: spa in 0/1, still in booting
+
+*Dec 10 06:34:58.151 UTC: %CMRP-5-CHASSIS_MONITOR_BOOT_TIME_PRINT: R0/0: cmand: Card F0 took 66 secs to boot
+*Dec 10 06:34:58.151 UTC: %CMRP-5-CHASSIS_MONITOR_BOOT_TIME_PRINT: R0/0: cmand: Card 0 took 66 secs to boot
+*Dec 10 06:34:58.151 UTC: %CMRP-5-CHASSIS_MONITOR_BOOT_TIME_PRINT: R0/0: cmand: Card 1 took 66 secs to boot
+*Dec 10 06:34:59.499 UTC: Switch to new extended attribute for slot 0 bay 1
+*Dec 10 06:35:00.864 UTC: modified extended attributes received from iomd(slot 0 bay 4 board 0)
+*Dec 10 06:35:00.865 UTC: %IOSXE_OIR-6-SOFT_RELOADSPA: SPA(PVDM4-32) reloaded on subslot 0/4
+*Dec 10 06:35:00.870 UTC: %SPA_OIR-6-OFFLINECARD: SPA (PVDM4-32) offline in subslot 0/4
+*Dec 10 06:35:25.094 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Tunnel189, changed state to up
+*Dec 10 06:35:26.086 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Tunnel89, changed state to up
+*Dec 10 06:35:26.562 UTC: %DUAL-5-NBRCHANGE: EIGRP-IPv4 100: Neighbor 100.22.0.93 (Tunnel89) is up: new adjacency
+*Dec 10 06:35:26.698 UTC: %DUAL-5-NBRCHANGE: EIGRP-IPv4 100: Neighbor 100.18.0.93 (Tunnel189) is up: new adjacency
+*Dec 10 06:35:27.580 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+*Dec 10 06:35:28.369 UTC: spa in 0/1, still in booting
+
+*Dec 10 06:35:28.475 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: waseem] [Source: 192.168.200.170] [localport: 22] at 09:35:28 AMM Thu Dec 10 2026
+*Dec 10 06:35:29.024 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:35:32.064 UTC: %PKI-6-AUTHORITATIVE_CLOCK: The system clock has been set.
+Dec 10 06:35:33.063 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 1 packet 
+Dec 10 06:35:33.090 UTC: spa in 0/1, still in booting
+
+Dec 10 06:35:55.778 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:36:01.284 UTC: %SYS-6-LOGOUT: User waseem has exited tty session 866(192.168.200.170)
+Dec 10 06:36:03.091 UTC: spa in 0/1, still in booting
+
+Dec 10 06:36:06.888 UTC: Switch to new extended attribute for slot 0 bay 4
+Dec 10 06:36:10.087 UTC: %SPA_OIR-6-ONLINECARD: SPA (NIM-4FXO) online in subslot 0/1
+Dec 10 06:36:11.379 UTC: %DSPRM-5-UP_DOWN: DSP 1 in subslot 0/1, changed state to up
+Dec 10 06:36:11.616 UTC: %LINK-3-UPDOWN: Interface Foreign Exchange Office 0/1/0, changed state to up
+Dec 10 06:36:11.806 UTC: %LINK-3-UPDOWN: Interface Foreign Exchange Office 0/1/1, changed state to up
+Dec 10 06:36:11.947 UTC: %LINK-3-UPDOWN: Interface Foreign Exchange Office 0/1/2, changed state to up
+Dec 10 06:36:12.072 UTC: %LINK-3-UPDOWN: Interface Foreign Exchange Office 0/1/3, changed state to up
+Dec 10 06:36:14.992 UTC: %LINK-3-UPDOWN: Interface Service-Engine0/1/0, changed state to up
+Dec 10 06:36:15.993 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Service-Engine0/1/0, changed state to up
+Dec 10 06:36:33.092 UTC: spa in 0/4, still in booting
+
+Dec 10 06:36:39.063 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 1 packet 
+Dec 10 06:36:40.035 UTC: %SPA_OIR-6-ONLINECARD: SPA (PVDM4-32) online in subslot 0/4
+Dec 10 06:36:40.055 UTC: %DSPRM-5-UP_DOWN: DSP 1 in subslot 0/4, changed state to up
+Dec 10 06:36:44.516 UTC: %LINK-3-UPDOWN: Interface Service-Engine0/4/0, changed state to up
+Dec 10 06:36:45.516 UTC: %LINEPROTO-5-UPDOWN: Line protocol on Interface Service-Engine0/4/0, changed state to up
+Dec 10 06:37:03.660 UTC: %SMART_LIC-6-REPORTING_REQUIRED: A Usage report acknowledgement will be required in 0 days.
+Dec 10 06:37:05.837 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:37:33.488 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: waseem] [Source: 192.168.200.140] [localport: 22] at 09:37:33 AMM Thu Dec 10 2026
+Dec 10 06:37:36.094 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:38:31.884 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: waseem] [Source: 192.168.200.170] [localport: 22] at 09:38:31 AMM Thu Dec 10 2026
+Dec 10 06:38:33.496 UTC: %SMART_LIC-3-COMM_FAILED: Communications failure with the Cisco Smart License Utility (CSLU) : Connection timed out 
+Dec 10 06:38:36.161 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:38:56.174 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:39:19.686 UTC: %SYS-6-PRIVCFG_ENCRYPT_SUCCESS: Successfully encrypted private config file
+Dec 10 06:39:21.795 UTC: %SYS-6-LOGOUT: User waseem has exited tty session 867(192.168.200.170)
+Dec 10 06:40:40.348 UTC: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 866 (192.168.200.140)), user waseem
+Dec 10 06:40:40.349 UTC: %SYS-6-LOGOUT: User waseem has exited tty session 866(192.168.200.140)
+Dec 10 06:40:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 06:41:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 06:46:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 6 packets 
+Dec 10 06:46:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 06:50:50.148 UTC: %CRYPTO_ENGINE-5-CSDL_COMPLIANCE_EXCEPTION_ADDED: Cisco PSB security compliance exception has been added by SSH Process for use of MD5
+Dec 10 06:52:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 06:52:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 06:57:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 06:57:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 07:02:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 4 packets 
+Dec 10 07:02:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 07:07:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:07:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 07:13:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:13:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 07:18:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:18:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 07:24:51.798 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 6 packets 
+Dec 10 07:24:51.799 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 07:30:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:30:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 07:35:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:35:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 07:39:04.885 UTC: %PKI-4-TRUSTPOOL_DOWNLOAD_FAILURE: Trustpool Download failed
+Dec 10 07:40:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 4 packets 
+Dec 10 07:40:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 07:45:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:45:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 07:48:30.267 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.143] [localport: 22] at 10:48:30 AMM Thu Dec 10 2026
+Dec 10 07:50:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 4 packets 
+Dec 10 07:50:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 07:51:35.818 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.143)
+Dec 10 07:55:51.752 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 07:55:51.752 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:01:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:01:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:06:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:06:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:12:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 6 packets 
+Dec 10 08:12:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 08:14:42.589 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.143] [localport: 22] at 11:14:42 AMM Thu Dec 10 2026
+Dec 10 08:18:00.579 UTC: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 866 (192.168.200.143)), user q.alhaj
+Dec 10 08:18:00.580 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.143)
+Dec 10 08:18:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:18:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:24:46.293 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.143] [localport: 22] at 11:24:46 AMM Thu Dec 10 2026
+Dec 10 08:24:50.700 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.143)
+Dec 10 08:24:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 6 packets 
+Dec 10 08:24:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 08:29:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 4 packets 
+Dec 10 08:30:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:34:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:35:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 5 packets 
+Dec 10 08:39:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 4 packets 
+Dec 10 08:40:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 08:41:18.345 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.140] [localport: 22] at 11:41:18 AMM Thu Dec 10 2026
+Dec 10 08:41:19.585 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.140)
+Dec 10 08:44:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:46:41.945 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.140] [localport: 22] at 11:46:41 AMM Thu Dec 10 2026
+Dec 10 08:46:43.457 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.140)
+Dec 10 08:46:51.747 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 08:50:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:51:51.748 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 4 packets 
+Dec 10 08:55:51.749 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.7 5 packets 
+Dec 10 08:56:13.713 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.140] [localport: 22] at 11:56:13 AMM Thu Dec 10 2026
+Dec 10 08:56:28.314 UTC: %SYS-6-PRIVCFG_ENCRYPT_SUCCESS: Successfully encrypted private config file
+Dec 10 08:56:38.734 UTC: %SYS-6-LOGOUT: User q.alhaj has exited tty session 866(192.168.200.140)
+Dec 10 08:57:51.746 UTC: %SEC-6-IPACCESSLOGS: list 50 denied 10.14.11.8 6 packets 
+Dec 10 08:59:13.256 UTC: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: q.alhaj] [Source: 192.168.200.140] [localport: 22] at 11:59:13 AMM Thu Dec 10 2026
+Dec 10 08:59:26.877 UTC: %SYS-6-PRIVCFG_ENCRYPT_SUCCESS: Successfully encrypted private config file
+
+===== show running-config =====
+Building configuration...
+
+Current configuration : 27214 bytes
+!
+! Last configuration change at 09:34:32 AMM Thu Dec 10 2026
+! NVRAM config last updated at 11:59:20 AMM Thu Dec 10 2026 by q.alhaj
+!
+version 17.9
+service tcp-keepalives-in
+service tcp-keepalives-out
+service timestamps debug datetime msec show-timezone
+service timestamps log datetime msec show-timezone
+service password-encryption
+service call-home
+platform qfp utilization monitor load 80
+no platform punt-keepalive disable-kernel-core
+platform qos match-statistics per-filter
+platform qos match-statistics per-ace
+!
+hostname Qastal-WH-RTR
+!
+boot-start-marker
+boot system flash bootflash:isr4300-universalk9.17.09.10.SPA.bin
+boot system flash bootflash:isr4300-universalk9.17.12.08.SPA.bin
+boot-end-marker
+!
+!
+vrf definition Mgmt-intf
+ !
+ address-family ipv4
+ exit-address-family
+ !
+ address-family ipv6
+ exit-address-family
+!
+security authentication failure rate 3 log
+logging userinfo
+logging buffered 160000
+logging console critical
+aaa new-model
+!
+!
+aaa group server tacacs+ BE-TACACS
+ server name ise-1
+ server name ise-2
+!
+aaa authentication login default local
+aaa authentication login CON none
+aaa authentication login VTY group BE-TACACS local
+aaa authentication enable default group BE-TACACS enable
+aaa authorization console
+aaa authorization config-commands
+aaa authorization exec CON none 
+aaa authorization exec VTY group BE-TACACS local if-authenticated 
+aaa authorization commands 1 VTY group BE-TACACS local if-authenticated 
+aaa authorization commands 15 VTY group BE-TACACS local if-authenticated 
+aaa accounting send stop-record authentication failure
+aaa accounting exec default start-stop group BE-TACACS
+aaa accounting commands 0 default start-stop group tacacs+
+aaa accounting commands 1 default start-stop group BE-TACACS
+aaa accounting commands 15 default start-stop group BE-TACACS
+aaa accounting network default start-stop group BE-TACACS
+aaa accounting connection default start-stop group BE-TACACS
+!
+!
+aaa session-id common
+clock timezone AMM 3 0
+!
+!
+!
+!
+!
+!
+!
+ip name-server 10.14.11.27 10.14.11.28
+no ip domain lookup
+ip domain lookup source-interface GigabitEthernet0/0/1.1
+ip domain name bankaletihad.com
+ip dhcp excluded-address 172.17.89.1 172.17.89.10
+!
+ip dhcp pool Voice
+ network 172.17.89.0 255.255.255.0
+ dns-server 10.14.11.8 10.14.11.7 
+ default-router 172.17.89.1 
+ option 150 ip 10.10.100.11 10.10.100.10 
+ lease infinite
+!
+!
+!
+login on-failure log every 3
+login on-success log
+!
+!
+!
+!
+!
+!
+!
+subscriber templating
+! 
+! 
+! 
+! 
+!
+multilink bundle-name authenticated
+!
+flow record NetFlow
+ description Config for NetFlow to Cacti
+ match ipv4 tos
+ match ipv4 protocol
+ match ipv4 source address
+ match ipv4 destination address
+ match transport source-port
+ match transport destination-port
+ collect transport tcp flags
+ collect interface input
+ collect counter bytes long
+ collect counter packets long
+ collect timestamp sys-uptime first
+ collect timestamp sys-uptime last
+!
+!
+flow record SW_FLOW_RECORD
+ description Config for NetFlow to SolarWinds
+ match ipv4 tos
+ match ipv4 protocol
+ match ipv4 source address
+ match ipv4 destination address
+ match transport source-port
+ match transport destination-port
+ match interface input
+ match flow direction
+ collect routing source as
+ collect routing destination as
+ collect routing next-hop address ipv4
+ collect ipv4 dscp
+ collect ipv4 id
+ collect ipv4 source prefix
+ collect ipv4 source mask
+ collect ipv4 destination mask
+ collect ipv4 ttl minimum
+ collect ipv4 ttl maximum
+ collect transport tcp flags
+ collect interface output
+ collect counter bytes
+ collect counter packets
+ collect timestamp sys-uptime first
+ collect timestamp sys-uptime last
+ collect application name
+ collect application http url
+ collect application http host
+!
+!
+flow record Netflow-In
+ match flow direction
+ match interface input
+ match ipv4 destination address
+ match ipv4 protocol
+ match ipv4 source address
+ match ipv4 tos
+ match transport destination-port
+ match transport source-port
+ collect counter bytes
+ collect counter packets
+ collect interface output
+!
+!
+flow record Netflow-Out
+ match flow direction
+ match interface output
+ match ipv4 destination address
+ match ipv4 protocol
+ match ipv4 source address
+ match ipv4 tos
+ match transport destination-port
+ match transport source-port
+ collect counter bytes
+ collect counter packets
+ collect interface input
+!
+!
+flow exporter NetFlow
+ description Config for NetFlow to Cacti
+ destination 128.127.200.202
+ source Loopback0
+ transport udp 2089
+ export-protocol ipfix
+ template data timeout 60
+!
+!
+flow exporter NETFLOW_TO_SW_FC
+ description Export NetFlow to SW FC
+ destination 192.168.200.150
+ source Loopback0
+ transport udp 2055
+ export-protocol ipfix
+ template data timeout 30
+ option interface-table
+ option application-table timeout 10
+!
+!
+flow exporter Netflow-to-Orion
+ destination 192.168.200.150
+ source Loopback0
+ transport udp 2055
+!
+!
+flow monitor NetFlow
+ exporter NetFlow
+ cache timeout active 60
+ record NetFlow
+!
+!
+flow monitor IPv4_NETFLOW
+ exporter NETFLOW_TO_SW_FC
+ cache timeout active 60
+ record SW_FLOW_RECORD
+!
+!
+flow monitor Netflow-Monitor-In
+ exporter Netflow-to-Orion
+ cache timeout inactive 10
+ cache timeout active 60
+ record Netflow-In
+!
+!
+flow monitor Netflow-Monitor-Out
+ exporter Netflow-to-Orion
+ cache timeout inactive 10
+ cache timeout active 60
+ record Netflow-Out
+!
+!
+!
+!
+!
+!
+password encryption aes
+!
+!
+trunk group FXO
+!
+!
+crypto pki trustpoint IOS-CA
+ enrollment url http://192.168.8.2:80
+ serial-number
+ revocation-check none
+ rsakeypair IOS-CA
+ auto-enroll 90 regenerate
+ hash sha512
+!
+crypto pki trustpoint IOS_CA
+ enrollment url http://192.168.8.2:80
+ serial-number
+ revocation-check none
+ rsakeypair IOS-CA
+ auto-enroll 90 regenerate
+ hash sha512
+!
+crypto pki trustpoint SLA-TrustPoint
+ enrollment pkcs12
+ revocation-check none
+ hash sha512
+!
+!
+crypto pki certificate chain IOS-CA
+crypto pki certificate chain IOS_CA
+crypto pki certificate chain SLA-TrustPoint
+ certificate ca 01
+  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030 
+  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363 
+  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934 
+  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305 
+  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720 
+  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 
+  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D 
+  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520 
+  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE 
+  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC 
+  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188 
+  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7 
+  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191 
+  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44 
+  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201 
+  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85 
+  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500 
+  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905 
+  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B 
+  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8 
+  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C 
+  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B 
+  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678 
+  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB 
+  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0 
+  D697DF7F 28
+  	quit
+!
+!
+!
+!
+voice service voip
+ allow-connections sip to sip
+ fax protocol t38 version 0 ls-redundancy 0 hs-redundancy 0 fallback none
+ trace
+ sip
+  bind control source-interface GigabitEthernet0/0/1.2
+  bind media source-interface GigabitEthernet0/0/1.2
+  registrar server expires max 600 min 60
+!
+voice class codec 1
+ codec preference 1 g729r8
+ codec preference 2 g729br8
+ codec preference 3 g711alaw
+ codec preference 4 g711ulaw
+!
+!
+!
+!
+voice class dualtone-detect-params 1
+ freq-max-deviation 50
+!
+voice class custom-cptone ABD
+ dualtone disconnect
+  frequency 425
+  cadence continuous 220
+!
+voice class custom-cptone pcm
+ dualtone disconnect
+  frequency 417
+  cadence 500 502 504 504
+!
+!
+!
+voice register global
+ default mode
+ no allow-hash-in-dn
+ system message SRST MODE
+ max-dn 10
+ max-pool 10
+!
+voice register pool  1
+ translation-profile outgoing SRST
+ registration-timer max 120 min 60
+ id network 172.17.85.0 mask 255.255.255.0
+ alias 1 81324 to 7700
+ codec g711ulaw
+!
+!
+voice translation-rule 10
+ rule 1 /81324/ /7700/
+!
+!
+voice translation-profile SRST
+ translate called 10
+!
+!
+!
+!
+!
+voice-card 0/1
+ no watchdog
+!
+voice-card 0/4
+ no watchdog
+!
+no license feature hseck9
+license udi pid ISR4331/K9 sn FDO211612LL
+license smart url cslu https://10.10.100.35/cslu/v1/pi/bankaletihad.com-1
+license smart usage interval 40
+archive
+ log config
+  logging enable
+  logging size 200
+  notify syslog contenttype plaintext
+memory free low-watermark processor 69085
+!
+diagnostic bootup level minimal
+!
+spanning-tree extend system-id
+!
+!
+enable secret 9 $14$ueIe$tpWpOhK541Wiak$WrFYroPFrXw7oWP0O/1wHeeXgvbso2xIdWyYyZtexeo
+!
+username local1 privilege 15 secret 9 $9$nZQCAQH8D0Eqzk$VMZQXUI7zkgLzmmJzZM6QfXSgxZcYuCq8e/1gwD2aWY
+username yaser privilege 15 secret 9 $9$LYjC/txbEPnH8U$QT0UOdbi/Qpl9pQmTt4AEYMN8FXHLxt88zNWCJPUAVA
+!
+redundancy
+ mode none
+!
+crypto ikev2 proposal IKEV2-PROPOSAL 
+ encryption aes-cbc-256
+ integrity sha256
+ group 14
+!
+crypto ikev2 policy IKEV2-POLICY 
+ match fvrf any
+ proposal IKEV2-PROPOSAL
+!
+crypto ikev2 keyring BRANCH-UNIFIED-KEYRING
+ peer HQ-UMNIAH
+  address 100.16.0.1
+  pre-shared-key M[XI7o%9R_3Cwe|~C@m}Ha2i9Wf$ZOhk(]co`v
+ !
+ peer HQ-ORANGE
+  address 100.20.0.1
+  pre-shared-key M[XI7o%9R_3Cwe|~C@m}Ha2i9Wf$ZOhk(]co`v
+ !
+!
+!
+crypto ikev2 profile BRANCH-UNIFIED-PROFILE
+ match identity remote address 100.16.0.1 255.255.255.255 
+ match identity remote address 100.20.0.1 255.255.255.255 
+ authentication remote pre-share
+ authentication local pre-share
+ keyring local BRANCH-UNIFIED-KEYRING
+!
+!
+!
+no cdp run
+!
+!
+class-map match-all DVR-QoS
+ match access-group name DVR-QoS
+!
+policy-map DVR-QoS
+ class DVR-QoS
+  police 512000 192000 384000 conform-action transmit  exceed-action drop  violate-action drop 
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+crypto isakmp policy 10
+ encryption aes 256
+ hash sha
+ authentication pre-share
+ group 14
+!
+crypto isakmp policy 200
+ encryption aes 256
+ hash sha256
+ group 14
+crypto isakmp key &E7!h#D4bN*7E!@i#H address 0.0.0.0        
+crypto isakmp keepalive 10 3
+!
+!
+crypto ipsec transform-set WANEnc-Cert esp-aes esp-sha256-hmac 
+ mode tunnel
+crypto ipsec transform-set ZAIN-TRANS-SET esp-aes esp-sha256-hmac 
+ mode tunnel
+crypto ipsec transform-set BRANCH-TRANS-SET esp-aes esp-sha256-hmac 
+ mode tunnel
+crypto ipsec transform-set TS-AES256-SHA256 esp-aes 256 esp-sha256-hmac 
+ mode transport
+!
+crypto ipsec profile BRANCH-WAN-CRYPTO-PROF
+ set transform-set TS-AES256-SHA256 
+ set ikev2-profile BRANCH-UNIFIED-PROFILE
+!
+crypto ipsec profile BRANCH-WAN-IKEv2-CRYPTO-PROF
+ set transform-set TS-AES256-SHA256 
+ set ikev2-profile BRANCH-UNIFIED-PROFILE
+!
+crypto ipsec profile WANEnc-CertProfile
+ set transform-set WANEnc-Cert 
+!
+crypto ipsec profile ZAIN-WAN-CRYPTO-PROF
+ set transform-set ZAIN-TRANS-SET 
+!
+!
+!
+crypto dynamic-map BRANCH-GRE-DYNAMIC-MAP 10
+ set transform-set BRANCH-TRANS-SET 
+!
+crypto dynamic-map ZAIN-GRE-DYNAMIC-MAP 10
+ set transform-set ZAIN-TRANS-SET 
+!
+!
+crypto map ZAIN-GRE-CRYPTO-MAP 10 ipsec-isakmp dynamic ZAIN-GRE-DYNAMIC-MAP 
+!
+!
+!
+!
+! 
+! 
+!
+!
+interface Loopback0
+ ip address 192.168.8.89 255.255.255.255
+!
+interface Tunnel89
+ description --- Zain 2M link ---
+ bandwidth 10000
+ ip address 100.22.0.94 255.255.255.252
+ delay 10
+ tunnel source 100.20.0.89
+ tunnel destination 100.20.0.1
+ tunnel protection ipsec profile BRANCH-WAN-CRYPTO-PROF
+!
+interface Tunnel189
+ description ##Umniah_6M_Link##
+ bandwidth 10000
+ ip address 100.18.0.94 255.255.255.252
+ ip mtu 1300
+ ip tcp adjust-mss 1260
+ tunnel source 100.16.0.89
+ tunnel destination 100.16.0.1
+ tunnel protection ipsec profile BRANCH-WAN-IKEv2-CRYPTO-PROF
+!
+interface GigabitEthernet0/0/0
+ description --- Zain 2M link ---
+ ip flow monitor Netflow-Monitor-Out output
+ ip address 100.20.0.89 255.255.254.0
+ negotiation auto
+!
+interface GigabitEthernet0/0/1
+ ip flow monitor NetFlow input
+ ip flow monitor Netflow-Monitor-In input
+ ip flow monitor NetFlow output
+ no ip address
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet0/0/1.1
+ encapsulation dot1Q 1 native
+ ip flow monitor NetFlow input
+ ip flow monitor IPv4_NETFLOW input
+ ip flow monitor NetFlow output
+ ip address 172.16.89.1 255.255.255.0
+!
+interface GigabitEthernet0/0/1.2
+ encapsulation dot1Q 10
+ ip flow monitor NetFlow input
+ ip flow monitor IPv4_NETFLOW input
+ ip flow monitor NetFlow output
+ ip address 172.17.89.1 255.255.255.0
+ no cdp enable
+!
+interface GigabitEthernet0/0/1.3
+ encapsulation dot1Q 20
+ ip flow monitor NetFlow input
+ ip flow monitor IPv4_NETFLOW input
+ ip flow monitor NetFlow output
+ ip address 172.18.89.1 255.255.255.0
+ ip access-group IPCAM in
+ no cdp enable
+!
+interface GigabitEthernet0/0/1.100
+ encapsulation dot1Q 100
+ ip address 10.140.89.1 255.255.255.192
+!
+interface GigabitEthernet0/0/2
+ ip flow monitor Netflow-Monitor-Out output
+ ip address 100.16.0.89 255.255.254.0
+ media-type sfp
+ negotiation auto
+!
+interface Service-Engine0/1/0
+!
+interface Service-Engine0/4/0
+!
+interface GigabitEthernet0
+ vrf forwarding Mgmt-intf
+ no ip address
+ shutdown
+ negotiation auto
+!
+!
+router eigrp 100
+ variance 2
+ network 100.18.0.94 0.0.0.0
+ network 100.22.0.94 0.0.0.0
+ network 100.200.0.14 0.0.0.0
+ network 172.16.89.0 0.0.0.255
+ network 172.17.89.0 0.0.0.255
+ network 172.18.89.0 0.0.0.255
+ network 192.168.8.89 0.0.0.0
+!
+no ip http server
+ip http authentication local
+no ip http secure-server
+ip http client source-interface GigabitEthernet0/0/1.1
+ip forward-protocol nd
+ip tftp source-interface Loopback0
+ip tftp blocksize 1024
+ip tacacs source-interface Loopback0 
+ip ssh bulk-mode 131072
+ip ssh time-out 60
+ip ssh source-interface Loopback0
+!
+!
+ip access-list standard SOLAR_WINDS_ACL
+ 7 permit 10.30.38.16
+ 8 permit 10.30.38.20
+ 9 permit 10.30.38.30
+ 10 permit 192.168.200.140
+ 20 permit 10.12.11.177
+ 30 deny   any log
+!
+ip access-list extended DVR-QoS
+ 10 permit ip 172.18.89.0 0.0.0.255 10.2.50.0 0.0.0.255
+ 20 deny ip any any
+ip access-list extended HTTP-Mgmt-Deny
+ 10 deny tcp any any eq www
+ 20 permit ip any any
+ip access-list extended SSH
+ 10 permit ip host 192.168.200.170 any
+ 20 permit ip host 192.168.200.140 any
+ 30 permit ip host 192.168.200.150 any
+ 40 permit ip host 10.2.60.11 any
+ 50 permit ip host 10.30.34.16 any
+ 60 permit ip host 10.5.64.16 any
+ 70 permit ip host 10.30.34.18 any
+ 80 permit ip host 10.5.64.20 any
+ 90 permit ip host 192.168.200.143 any
+ 200 deny ip any any
+!
+ip sla 1
+ icmp-echo 192.168.200.140 source-ip 192.168.8.89
+  threshold 2
+  timeout 1000
+  frequency 5
+ip sla schedule 1 life forever start-time now
+logging history size 250
+logging source-interface Loopback0
+logging host 192.168.210.10 transport udp port 5514
+logging host 192.168.200.150
+logging host 192.168.200.140
+logging host 10.30.38.30
+logging host 10.30.38.16
+logging host 10.30.38.20
+ip access-list standard 50
+ 10 permit 128.127.100.1
+ 20 permit 192.168.204.2
+ 30 deny   any log
+!
+snmp-server group testuser v3 priv 
+snmp-server group SOLAR_Group v3 priv write SOLAR_View access SOLAR_WINDS_ACL
+snmp-server view SOLAR_View iso included
+no snmp-server trap authentication vrf
+no snmp-server trap authentication acl-failure
+snmp-server trap-source Loopback0
+snmp-server source-interface informs Loopback0
+snmp-server enable traps snmp authentication linkdown linkup coldstart warmstart
+snmp-server enable traps vrrp
+snmp-server enable traps pfr
+snmp-server enable traps flowmon
+snmp-server enable traps ds1
+snmp-server enable traps entity-perf throughput-notif
+snmp-server enable traps sdwan omp system policy security
+snmp-server enable traps ds3
+snmp-server enable traps call-home message-send-fail server-fail
+snmp-server enable traps tty
+snmp-server enable traps eigrp
+snmp-server enable traps ospf state-change
+snmp-server enable traps ospf errors
+snmp-server enable traps ospf retransmit
+snmp-server enable traps ospf lsa
+snmp-server enable traps ospf cisco-specific state-change nssa-trans-change
+snmp-server enable traps ospf cisco-specific state-change shamlink interface
+snmp-server enable traps ospf cisco-specific state-change shamlink neighbor
+snmp-server enable traps ospf cisco-specific errors
+snmp-server enable traps ospf cisco-specific retransmit
+snmp-server enable traps ospf cisco-specific lsa
+snmp-server enable traps casa
+snmp-server enable traps xgcp
+snmp-server enable traps smart-license
+snmp-server enable traps cef resource-failure peer-state-change peer-fib-state-change inconsistency
+snmp-server enable traps memory bufferpeak
+snmp-server enable traps config-copy
+snmp-server enable traps config
+snmp-server enable traps config-ctid
+snmp-server enable traps dhcp
+snmp-server enable traps dsp card-status
+snmp-server enable traps dsp oper-state
+snmp-server enable traps dsp video-usage
+snmp-server enable traps dsp video-out-of-resource
+snmp-server enable traps fru-ctrl
+snmp-server enable traps entity
+snmp-server enable traps event-manager
+snmp-server enable traps frame-relay
+snmp-server enable traps frame-relay subif
+snmp-server enable traps hsrp
+snmp-server enable traps pimstdmib neighbor-loss invalid-register invalid-join-prune rp-mapping-change interface-election
+snmp-server enable traps ipmulticast
+snmp-server enable traps isis
+snmp-server enable traps ip local pool
+snmp-server enable traps msdp
+snmp-server enable traps mvpn
+snmp-server enable traps ospfv3 state-change
+snmp-server enable traps ospfv3 errors
+snmp-server enable traps pim neighbor-change rp-mapping-change invalid-pim-message
+snmp-server enable traps pppoe
+snmp-server enable traps cpu threshold
+snmp-server enable traps rsvp
+snmp-server enable traps syslog
+snmp-server enable traps l2tun session
+snmp-server enable traps l2tun pseudowire status
+snmp-server enable traps aaa_server
+snmp-server enable traps atm subif
+snmp-server enable traps pki
+snmp-server enable traps ethernet evc status create delete
+snmp-server enable traps ether-oam
+snmp-server enable traps ethernet cfm cc mep-up mep-down cross-connect loop config
+snmp-server enable traps ethernet cfm crosscheck mep-missing mep-unknown service-up
+snmp-server enable traps entity-state
+snmp-server enable traps entity-qfp mem-res-thresh throughput-notif
+snmp-server enable traps adslline
+snmp-server enable traps vdsl2line
+snmp-server enable traps entity-sensor
+snmp-server enable traps flash insertion removal lowspace
+snmp-server enable traps srp
+snmp-server enable traps entity-diag boot-up-fail hm-test-recover hm-thresh-reached scheduled-test-fail
+snmp-server enable traps isdn call-information
+snmp-server enable traps isdn layer2
+snmp-server enable traps isdn chan-not-avail
+snmp-server enable traps isdn ietf
+snmp-server enable traps cnpd
+snmp-server enable traps bfd
+snmp-server enable traps bgp cbgp2
+snmp-server enable traps nhrp nhs
+snmp-server enable traps nhrp nhc
+snmp-server enable traps nhrp nhp
+snmp-server enable traps nhrp quota-exceeded
+snmp-server enable traps ipsla
+snmp-server enable traps stpx inconsistency root-inconsistency loop-inconsistency
+snmp-server enable traps dial
+snmp-server enable traps c3g
+snmp-server enable traps LTE
+snmp-server enable traps vtp
+snmp-server enable traps vlancreate
+snmp-server enable traps vlandelete
+snmp-server enable traps bridge newroot topologychange
+snmp-server enable traps port-security
+snmp-server enable traps auth-framework sec-violation
+snmp-server enable traps ike policy add
+snmp-server enable traps ike policy delete
+snmp-server enable traps ike tunnel start
+snmp-server enable traps ike tunnel stop
+snmp-server enable traps ipsec cryptomap add
+snmp-server enable traps ipsec cryptomap delete
+snmp-server enable traps ipsec cryptomap attach
+snmp-server enable traps ipsec cryptomap detach
+snmp-server enable traps ipsec tunnel start
+snmp-server enable traps ipsec tunnel stop
+snmp-server enable traps ipsec too-many-sas
+snmp-server enable traps gdoi gm-start-registration
+snmp-server enable traps gdoi gm-registration-complete
+snmp-server enable traps gdoi gm-re-register
+snmp-server enable traps gdoi gm-rekey-rcvd
+snmp-server enable traps gdoi gm-rekey-fail
+snmp-server enable traps gdoi ks-rekey-pushed
+snmp-server enable traps gdoi gm-incomplete-cfg
+snmp-server enable traps gdoi ks-no-rsa-keys
+snmp-server enable traps gdoi ks-new-registration
+snmp-server enable traps gdoi ks-reg-complete
+snmp-server enable traps gdoi ks-role-change
+snmp-server enable traps gdoi ks-gm-deleted
+snmp-server enable traps gdoi ks-peer-reachable
+snmp-server enable traps gdoi ks-peer-unreachable
+snmp-server enable traps firewall serverstatus
+snmp-server enable traps bulkstat collection transfer
+snmp-server enable traps alarms informational
+snmp-server enable traps vrfmib vrf-up vrf-down vnet-trunk-up vnet-trunk-down
+snmp-server enable traps ethernet cfm alarm
+snmp-server enable traps rf
+snmp-server enable traps transceiver all
+snmp-server enable traps voice
+snmp-server enable traps ccme
+snmp-server enable traps srst
+snmp-server host 10.12.11.177 version 3 priv SOLAR_User 
+snmp-server host 10.30.38.16 version 3 priv SOLAR_User 
+snmp-server host 10.30.38.20 version 3 priv SOLAR_User 
+snmp-server host 10.30.38.30 version 3 priv SOLAR_User 
+snmp-server host 192.168.200.140 version 3 priv SOLAR_User 
+snmp-server host 128.127.50.15 version 3 priv testuser 
+snmp-server context yaser
+!
+tacacs-server key 7 096F4104091039171F
+tacacs server ise-1
+ address ipv4 192.168.204.5
+ key 7 047E1F0F0701480F1A1C
+tacacs server ise-2
+ address ipv4 192.168.204.6
+ key 7 1320031B032C006B3821
+!
+!
+!
+control-plane
+!
+!
+voice-port 0/1/0
+ trunk-group FXO
+ supervisory disconnect dualtone mid-call
+ supervisory custom-cptone ABD
+ supervisory dualtone-detect-params 1
+ cptone JO
+ timeouts call-disconnect 1
+ timeouts wait-release 1
+ timing hookflash-out 500
+ connection plar opx 81324
+ description ##PHONE NUMBER##
+ caller-id enable
+!
+voice-port 0/1/1
+ trunk-group FXO
+ supervisory disconnect dualtone mid-call
+ supervisory custom-cptone pcm
+ supervisory dualtone-detect-params 1
+ cptone JO
+ timeouts call-disconnect 1
+ timeouts wait-release 1
+ timing hookflash-out 500
+ description ##PHONE NUMBER##
+ caller-id enable
+!
+voice-port 0/1/2
+!
+voice-port 0/1/3
+!
+mgcp behavior rsip-range tgcp-only
+mgcp behavior comedia-role none
+mgcp behavior comedia-check-media-src disable
+mgcp behavior comedia-sdp-force disable
+!
+mgcp profile default
+!
+!
+!
+!
+dial-peer voice 10 voip
+ description Dial-peer_To_CUCM-2
+ destination-pattern 81324
+ session protocol sipv2
+ session target ipv4:10.10.100.11
+ voice-class codec 1  
+ dtmf-relay sip-info sip-kpml sip-notify
+!
+dial-peer voice 11 voip
+ description Dial-peer_To_CUCM-1
+ preference 1
+ destination-pattern 81324
+ session protocol sipv2
+ session target ipv4:10.10.100.10
+ voice-class codec 1  
+ dtmf-relay sip-info sip-kpml sip-notify
+!
+dial-peer voice 915 pots
+ trunkgroup FXO
+ destination-pattern 9[4-6]......
+!
+dial-peer voice 916 pots
+ trunkgroup FXO
+ destination-pattern 90[1-9].......
+ forward-digits 9
+!
+dial-peer voice 917 pots
+ trunkgroup FXO
+ destination-pattern 907[7-9].......
+ forward-digits 10
+!
+dial-peer voice 15 voip
+ destination-pattern ^[^9]...$
+ session protocol sipv2
+ session target ipv4:10.10.100.11
+ voice-class codec 1  
+ dtmf-relay sip-notify sip-kpml
+!
+dial-peer voice 16 voip
+ preference 1
+ destination-pattern ^[^9]...$
+ session protocol sipv2
+ session target ipv4:10.10.100.10
+ voice-class codec 1  
+ dtmf-relay sip-notify sip-kpml
+!
+!
+sip-ua 
+  retry invite 2
+  timers trying 150
+!
+banner motd ^CCC
+
+*******************************************************************************
+*                                                                             *
+*  This is a private computer system. It is for authorized use only. Users    *
+*  (authorized or unauthorized) have no explicit or implicit expectation of   *
+*  privacy.                                                                   *
+*                                                                             *
+*  Any or all uses of this system and all files on this system may be         *
+*  intercepted, monitored, recorded, copied, audited, inspected, and          *
+*  disclosed to authorized site, law enforcement personnel, as well as        *
+*  authorized officials of other agencies.  By using this system, the user    *
+*  consents to such interception, monitoring, recording, copying, auditing,   *
+*  inspection, and disclosure at the discretion of authorized site personnel. *
+*                                                                             *
+*  Unauthorized or improper use of this system may result in administrative   *
+*  disciplinary action and civil and criminal penalties. By continuing to     *
+*  use this system you indicate your awareness of and consent to these terms  *
+*  and conditions of use. LOG OFF IMMEDIATELY if you do not agree to the      *
+*  conditions stated in this warning.                                         *
+*                                                                             *
+*******************************************************************************
+
+^C
+!
+line con 0
+ exec-timeout 3 0
+ authorization exec CON
+ logging synchronous
+ login authentication CON
+ stopbits 1
+line aux 0
+ privilege level 0
+ no exec
+line vty 0
+ access-class SSH in
+ exec-timeout 3 0
+ privilege level 0
+ no activation-character
+ authorization commands 1 VTY
+ authorization commands 15 VTY
+ authorization exec VTY
+ logging synchronous
+ login authentication VTY
+ transport preferred telnet
+ transport input ssh
+ transport output ssh
+line vty 1 4
+ access-class SSH in
+ exec-timeout 3 0
+ privilege level 0
+ authorization commands 1 VTY
+ authorization commands 15 VTY
+ authorization exec VTY
+ logging synchronous
+ login authentication VTY
+ transport preferred telnet
+ transport input ssh
+ transport output ssh
+line vty 5 15
+ access-class SSH in
+ exec-timeout 3 0
+ privilege level 0
+ transport preferred telnet
+ transport input ssh
+ transport output ssh
+!
+call-home
+ ! If contact email address in call-home is configured as sch-smart-licensing@cisco.com
+ ! the email address configured in Cisco Smart License Portal will be used as contact email address to send SCH notifications.
+ contact-email-addr sch-smart-licensing@cisco.com
+ profile "CiscoTAC-1"
+  active
+  destination transport-method http
+ntp authentication-key 10 md5 09627A393920031B030D007B7977 7
+ntp authenticate
+ntp trusted-key 10
+ntp source Loopback0
+ntp access-group peer 50
+ntp server 10.14.11.8
+ntp server 192.168.204.2 key 10
+ntp server 10.14.11.7
+!
+!
+!
+!
+!
+!
+end
+

@@ -1,0 +1,3 @@
+﻿[2026-12-10 11:46:40] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-10 11:46:42] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 11:46:43] OK    Qastal-WH-RTR (192.168.8.89) already runs IOS-XE 17.09.10, the target build.

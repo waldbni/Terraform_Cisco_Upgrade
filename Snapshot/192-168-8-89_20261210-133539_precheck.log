@@ -1,0 +1,8 @@
+﻿[2026-12-10 13:35:39] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-10 13:35:40] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 13:35:41] INFO  Calculating the MD5 of isr4300-universalk9.17.09.10.SPA.bin (734 MB)
+[2026-12-10 13:35:47] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 13:35:54] OK    Running config saved to startup config (write memory).
+[2026-12-10 13:35:56] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-133539_pre-upgrade-running-config.cfg
+[2026-12-10 13:36:05] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Snapshot\Qastal-WH-RTR_192-168-8-89_20261210-133539_pre-snapshot.txt
+[2026-12-10 13:36:05] ERROR show platform resources reports a Critical (C) state.

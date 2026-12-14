@@ -1,0 +1,9 @@
+﻿[2026-12-10 13:49:41] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-10 13:49:43] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 13:49:44] INFO  Calculating the MD5 of isr4300-universalk9.17.09.10.SPA.bin (734 MB)
+[2026-12-10 13:49:48] INFO  bootflash: 966 MB free, image + 10% needs 807 MB
+[2026-12-10 13:49:51] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 13:49:59] OK    Running config saved to startup config (write memory).
+[2026-12-10 13:50:00] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-134941_pre-upgrade-running-config.cfg
+[2026-12-10 13:50:09] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Snapshot\Qastal-WH-RTR_192-168-8-89_20261210-134941_pre-snapshot.txt
+[2026-12-10 13:50:09] OK    Qastal-WH-RTR is ready: 17.12.08 -> 17.09.10 with isr4300-universalk9.17.09.10.SPA.bin. Next: terraform apply.

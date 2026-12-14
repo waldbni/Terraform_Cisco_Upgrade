@@ -1,0 +1,7 @@
+﻿[2026-12-10 12:45:10] INFO  PRECHECK 192.168.8.89: ISR4331 17.09.10 -> 17.12.08
+[2026-12-10 12:45:12] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 12:45:16] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 12:45:23] OK    Running config saved to startup config (write memory).
+[2026-12-10 12:45:24] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-124510_pre-upgrade-running-config.cfg
+[2026-12-10 12:45:33] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Snapshot\Qastal-WH-RTR_192-168-8-89_20261210-124510_pre-snapshot.txt
+[2026-12-10 12:45:33] ERROR Firmware file not found: ansible\images\isr4300-universalk9.17.12.08.SPA.bin

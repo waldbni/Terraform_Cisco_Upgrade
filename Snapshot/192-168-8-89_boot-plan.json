@@ -1,0 +1,7 @@
+﻿{
+    "old_image":  "bootflash:isr4300-universalk9.17.09.10.SPA.bin",
+    "new_image":  "bootflash:isr4300-universalk9.17.12.08.SPA.bin",
+    "old_build":  "17.09.10",
+    "new_build":  "17.12.08",
+    "set_at":  "2026-12-10T13:03:26"
+}

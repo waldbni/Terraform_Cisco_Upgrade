@@ -1,0 +1,3 @@
+﻿[2026-12-10 11:41:17] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-10 11:41:18] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 11:41:19] ERROR PRECHECK STOPPED: The property 'hsrp' cannot be found on this object. Verify that the property exists.

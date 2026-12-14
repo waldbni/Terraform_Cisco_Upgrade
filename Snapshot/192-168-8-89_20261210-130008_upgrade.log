@@ -1,0 +1,21 @@
+﻿[2026-12-10 13:00:08] INFO  UPGRADE 192.168.8.89: 17.09.10 -> 17.12.08
+[2026-12-10 13:00:09] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 13:00:12] INFO  Copying isr4300-universalk9.17.12.08.SPA.bin (742 MB) to bootflash: by SCP. This can take a long time over a WAN link.
+[2026-12-10 13:02:47] OK    Copy finished in 3 minutes.
+[2026-12-10 13:02:47] INFO  Running verify /md5 on the router (a few minutes).
+[2026-12-10 13:03:06] OK    MD5 matches: 46c10da74f25d274011ee8f24c3ed55f
+[2026-12-10 13:03:07] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 13:03:15] OK    Running config saved to startup config (write memory).
+[2026-12-10 13:03:16] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-130008_pre-boot-change-running-config.cfg
+[2026-12-10 13:03:16] INFO  config: no boot system
+[2026-12-10 13:03:17] INFO  config: boot system bootflash:isr4300-universalk9.17.12.08.SPA.bin
+[2026-12-10 13:03:17] INFO  config: boot system bootflash:isr4300-universalk9.17.09.10.SPA.bin
+[2026-12-10 13:03:18] INFO  config: config-register 0x2102
+[2026-12-10 13:03:26] OK    Running config saved to startup config (write memory).
+[2026-12-10 13:03:26] OK    Boot order set: 1) bootflash:isr4300-universalk9.17.12.08.SPA.bin  2) bootflash:isr4300-universalk9.17.09.10.SPA.bin (backup)
+[2026-12-10 13:03:26] WARN  Reloading Qastal-WH-RTR
+[2026-12-10 13:03:34] INFO  Session ended during reload (expected): Exception calling "Read" with "0" argument(s): "SSH session closed. Connection to 192.168.8.89 closed by remote host. Connection to 192.168.8.89 closed."
+[2026-12-10 13:03:37] INFO  Router is down (reloading). Waiting for it to come back.
+[2026-12-10 13:10:07] INFO  SSH port is open again.
+[2026-12-10 13:10:39] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 13:10:39] OK    UPGRADE DONE: Qastal-WH-RTR runs 17.12.08 from bootflash:isr4300-universalk9.17.12.08.SPA.bin. Next: terraform apply -var step=postcheck

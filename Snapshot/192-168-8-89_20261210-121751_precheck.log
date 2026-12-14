@@ -1,0 +1,10 @@
+﻿[2026-12-10 12:17:51] INFO  PRECHECK 192.168.8.89: ISR4331 17.09.10 -> 17.12.08
+[2026-12-10 12:17:52] INFO  Connected to Qastal-WH-RTR (192.168.8.89)
+[2026-12-10 12:17:53] INFO  Calculating the MD5 of isr4300-universalk9.17.12.08.SPA.bin (742 MB)
+[2026-12-10 12:17:57] INFO  bootflash: 239 MB free (minimum 1.5 GB)
+[2026-12-10 12:17:59] WARN  Running config has unsaved changes: saving it.
+[2026-12-10 12:18:05] OK    Running config saved to startup config (write memory).
+[2026-12-10 12:18:06] OK    Config backup: C:\Treea Fourm Packeges\Cisco\Backup\Qastal-WH-RTR_192-168-8-89_20261210-121751_pre-upgrade-running-config.cfg
+[2026-12-10 12:18:16] OK    System snapshot: C:\Treea Fourm Packeges\Cisco\Snapshot\Qastal-WH-RTR_192-168-8-89_20261210-121751_pre-snapshot.txt
+[2026-12-10 12:18:16] ERROR show platform resources reports a Critical (C) state.
+[2026-12-10 12:18:16] ERROR bootflash: has only 239 MB free; at least 1.5 GB must be free. Delete old images that are not the running image and not in show bootvar.

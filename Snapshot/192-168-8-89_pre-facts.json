@@ -1,0 +1,23 @@
+﻿{
+    "version":  "17.12.08",
+    "model":  "ISR4331",
+    "system_image":  "bootflash:isr4300-universalk9.17.12.08.SPA.bin",
+    "config_register":  "0x2102",
+    "uptime":  "41 minutes",
+    "boot_variable":  "bootflash:isr4300-universalk9.17.12.08.SPA.bin,12;bootflash:isr4300-universalk9.17.09.10.SPA.bin,12;",
+    "free_bytes":  1012654080,
+    "cpu_5min":  6,
+    "alarm_critical":  false,
+    "resource_crit":  false,
+    "resource_crit_lines":  "",
+    "ipint_up":  12,
+    "ospf_full":  0,
+    "bgp_est":  0,
+    "eigrp_nbr":  2,
+    "crypto_up":  2,
+    "route_total":  7,
+    "cdp_total":  0,
+    "hsrp":  [
+
+             ]
+}

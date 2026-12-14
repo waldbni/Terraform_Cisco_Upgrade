@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars and fill in. Use forward slashes in Windows paths.
+# Credentials are never in this file: set ISR_USERNAME and ISR_PASSWORD (see README).
+
+router_ip     = "10.10.10.1"
+model         = "ISR4331"
+current_build = "17.09.04a"
+target_build  = "17.12.04"
+firmware_path = "C:/Firmware/isr4300-universalk9.17.12.04.SPA.bin"
+backup_path   = "C:/ISR-Upgrade/backups"
+snapshot_path = "C:/ISR-Upgrade/snapshots"
+
+# Optional
+# firmware_md5           = ""      # MD5 from Cisco Software Download
+# copy_method            = "auto"  # auto | scp | http (router pulls from this PC, no router change)
+# http_port              = 8099    # allow inbound from the router in Windows Firewall
+# workstation_ip         = ""      # only if the router reaches this PC through NAT# reload_timeout_minutes = 30
+# powershell             = "powershell"  # default; "pwsh" if PowerShell 7 is installed

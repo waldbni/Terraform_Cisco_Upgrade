@@ -1,0 +1,58 @@
+# PortScape change template: ISR 4K IOS-XE upgrade (Terraform + PowerShell)
+# Map these blocks to the PortScape job fields you used for the ADC upgrade.
+template:
+  name: ISR 4K IOS-XE upgrade (boot system, previous image as backup)
+  owner: Network Engineering
+  devices_per_change: 1
+
+change:
+  cr_number_required: true
+  approvals: { required: 1, self_approval: false }
+  window: { block: "Sun-Thu 08:00-17:00 Asia/Amman" }   # no production reload in business hours
+
+runner:
+  shell: powershell                 # Windows PowerShell 5.1; pwsh only if PowerShell 7 is installed
+  working_dir: "C:/PortScape/projects/isr4k-iosxe-upgrade"
+  workspace: "terraform workspace select -or-create {{ device.ip | replace('.', '-') }}"
+  tfvars: "routers/{{ device.name }}.tfvars"    # or terraform.tfvars for a single router
+  credentials:                      # the engineer's own login, privilege 15
+    env:
+      ISR_USERNAME: "{{ login.username }}"
+      ISR_PASSWORD: "{{ login.password }}"
+  keep_artifacts: [backup_path, snapshot_path, isr-upgrade.tfplan]
+
+jobs:
+  - id: init
+    title: Init and validate
+    commands:
+      - terraform init -input=false
+      - terraform validate
+
+  - id: precheck
+    title: "Step 1 - precheck (terraform plan)"
+    command: terraform plan -input=false -var-file={{ tfvars }} -out=isr-upgrade.tfplan -detailed-exitcode
+    exit_codes:
+      0: graceful_stop     # router already on target build: show the warning, close the change
+      2: ready             # precheck passed: show the plan to the approver
+      1: failed            # precheck failed: show the PRECHECK FAILED reasons
+    show_to_approver: true
+
+  - id: upgrade
+    title: "Step 2 - upgrade and reload (terraform apply)"
+    command: terraform apply -input=false isr-upgrade.tfplan
+    requires: [precheck=ready, approval]
+    in_window_only: true
+    timeout_minutes: 150          # copy + MD5 + reload; raise for slow WAN links
+    on_fail: notify               # then decide: rollback job, or console
+
+  - id: postcheck
+    title: "Step 3 - postcheck (compare with the pre snapshot)"
+    command: terraform apply -input=false -auto-approve -var-file={{ tfvars }} -var step=postcheck
+    requires: [upgrade]
+    on_fail: notify
+
+  - id: rollback
+    title: "Rollback - boot the previous image again"
+    command: terraform apply -input=false -auto-approve -var-file={{ tfvars }} -var step=rollback
+    run: [manual]
+    in_window_only: true

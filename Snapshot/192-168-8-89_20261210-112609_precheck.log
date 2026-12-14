@@ -1,0 +1,2 @@
+﻿[2026-12-10 11:26:09] INFO  PRECHECK 192.168.8.89: ISR4331 17.12.08 -> 17.09.10
+[2026-12-10 11:26:09] ERROR PRECHECK STOPPED: The Posh-SSH module is missing. Run: Install-Module Posh-SSH -Scope CurrentUser
